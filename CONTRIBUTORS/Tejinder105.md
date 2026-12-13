@@ -1,4 +1,4 @@
-# <Tejinderpal Singh>
+# Tejinderpal Singh
 
 - **GitHub:** [@Tejinder105](https://github.com/Tejinder105)
 - **Discord:**  ironmaan1_1
