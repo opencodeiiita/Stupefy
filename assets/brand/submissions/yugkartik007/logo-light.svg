@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Stupefy logo">
+  <title>Stupefy</title>
+  <defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F59E0B"/><stop offset="1" stop-color="#C2410C"/></linearGradient></defs>
+  <g id="mark">
+    <g id="rays">
+      <path d="M 256.0 186.0 L 256.0 38.0" stroke-linecap="round" fill="none" stroke="url(#gl)" stroke-width="46"/>
+      <path d="M 195.4 221.0 L 107.0 170.0" stroke-linecap="round" fill="none" stroke="#3B348C" stroke-width="46"/>
+      <path d="M 195.4 291.0 L 107.0 342.0" stroke-linecap="round" fill="none" stroke="#3B348C" stroke-width="46"/>
+      <path d="M 256.0 326.0 L 256.0 428.0" stroke-linecap="round" fill="none" stroke="#3B348C" stroke-width="46"/>
+      <path d="M 316.6 291.0 L 405.0 342.0" stroke-linecap="round" fill="none" stroke="#3B348C" stroke-width="46"/>
+      <path d="M 316.6 221.0 L 405.0 170.0" stroke-linecap="round" fill="none" stroke="#3B348C" stroke-width="46"/>
+    </g>
+    <circle id="core" cx="256.0" cy="256.0" r="40" fill="#EA580C"/>
+  </g>
+</svg>
