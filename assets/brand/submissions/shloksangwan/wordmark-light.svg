@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 94" width="764" height="188" role="img" aria-labelledby="title">
+  <title id="title">Stupefy</title>
+  <g id="mark" transform="translate(2 8.2) scale(1.2)">
+    <path id="lines" fill="#17324D" d="M42 9H24A14 14 0 0 0 24 37H40A4 4 0 0 1 40 45H10V55H40A14 14 0 0 0 40 27H24A4 4 0 0 1 24 19H42Z"/>
+    <rect id="cursor" x="47" y="9" width="10" height="10" fill="#D9482B"/>
+  </g>
+  <g id="wordmark" fill="#17324D" transform="translate(94 30) scale(1.25)">
+    <path id="S" transform="translate(0 0)" d="M28 -12H12.25A12.25 12.25 0 0 0 12.25 12.5H15.75A5.25 5.25 0 0 1 15.75 23H1V30H15.75A12.25 12.25 0 0 0 15.75 5.5H12.25A5.25 5.25 0 0 1 12.25 -5H28Z"/>
+    <path id="t" transform="translate(33 0)" d="M7 -9H14V0H22V7H14V18.5A4.5 4.5 0 0 0 18.5 23H22V30H18.5A11.5 11.5 0 0 1 7 18.5V7H1V0H7Z"/>
+    <path id="u" transform="translate(61 0)" d="M0 0H7V17A6 6 0 0 0 19 17V0H26V17A13 13 0 0 1 0 17Z"/>
+    <path id="p" transform="translate(94 0)" d="M0 0H7V42H0ZM15 0A15 15 0 0 1 15 30A15 15 0 0 1 15 0ZM15 7A8 8 0 0 0 15 23A8 8 0 0 0 15 7Z"/>
+    <path id="e" transform="translate(130 0)" fill-rule="evenodd" d="M29.7 18H7.58A8 8 0 0 0 21.13 20.14L26.49 24.64A15 15 0 1 1 29.7 18ZM7.58 12H22.42A8 8 0 0 0 7.58 12Z"/>
+    <path id="f" transform="translate(164 0)" d="M24 -12V-5H19A5 5 0 0 0 14 0H23V7H14V30H7V7H1V0H7A12 12 0 0 1 19 -12Z"/>
+    <path id="y" transform="translate(193 0)" d="M0 0H7V17A6 6 0 0 0 19 17V0H26V17A13 13 0 0 1 0 17ZM19 10H26V29A13 13 0 0 1 13 42H4V35H13A6 6 0 0 0 19 29Z"/>
+  </g>
+</svg>

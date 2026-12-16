@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Stupefy</title>
+  <path id="lines" fill="#17324D" d="M42 9H24A14 14 0 0 0 24 37H40A4 4 0 0 1 40 45H10V55H40A14 14 0 0 0 40 27H24A4 4 0 0 1 24 19H42Z"/>
+  <rect id="cursor" x="47" y="9" width="10" height="10" fill="#D9482B"/>
+</svg>
