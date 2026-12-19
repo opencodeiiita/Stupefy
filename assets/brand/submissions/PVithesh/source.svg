@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+  xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+  viewBox="0 0 1200 760"
+  width="1200"
+  height="760"
+  role="img"
+  aria-label="Stupefy Brand Identity Master Source"
+>
+  <title>Stupefy Brand Identity — Master Editable Source</title>
+
+  <g id="layer-backgrounds" inkscape:groupmode="layer" inkscape:label="01-Backgrounds">
+    <rect x="0" y="0" width="1200" height="760" fill="#F1F5F9" />
+    <rect x="40" y="40" width="540" height="320" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+    <rect x="620" y="40" width="540" height="320" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="2" />
+    <rect x="40" y="400" width="540" height="320" rx="16" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" />
+    <rect x="620" y="400" width="540" height="320" rx="16" fill="#0B1120" stroke="#1E293B" stroke-width="2" />
+  </g>
+
+  <g id="layer-light-assets" inkscape:groupmode="layer" inkscape:label="02-Light-Mode-Assets">
+    <text x="72" y="84" fill="#64748B" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="1.2">LIGHT MODE — MARK &amp; WORDMARK</text>
+    <g id="light-logo-mark" transform="translate(80, 128) scale(4)">
+      <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#0F172A" />
+      <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#2563EB" />
+      <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#0F766E" />
+    </g>
+    <g id="light-wordmark" transform="translate(260, 162)">
+      <g transform="translate(0, 8) scale(1.25)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#0F172A" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#2563EB" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#0F766E" />
+      </g>
+      <text x="50" y="39" fill="#0F172A" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8">Stupefy</text>
+    </g>
+  </g>
+
+  <g id="layer-dark-assets" inkscape:groupmode="layer" inkscape:label="03-Dark-Mode-Assets">
+    <text x="652" y="84" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="1.2">DARK MODE — MARK &amp; WORDMARK</text>
+    <g id="dark-logo-mark" transform="translate(660, 128) scale(4)">
+      <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+      <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+      <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+    </g>
+    <g id="dark-wordmark" transform="translate(840, 162)">
+      <g transform="translate(0, 8) scale(1.25)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+      </g>
+      <text x="50" y="39" fill="#F8FAFC" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="34" font-weight="700" letter-spacing="-0.8">Stupefy</text>
+    </g>
+  </g>
+
+  <g id="layer-favicons" inkscape:groupmode="layer" inkscape:label="04-Favicons-and-Scale">
+    <text x="72" y="444" fill="#64748B" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="1.2">FAVICON &amp; LEGIBILITY SCALE (128PX / 48PX / 32PX / 16PX)</text>
+    <g transform="translate(80, 486) scale(4)">
+      <rect width="32" height="32" rx="7" fill="#0F172A" />
+      <g transform="translate(4, 4) scale(0.75)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+      </g>
+    </g>
+    <g transform="translate(260, 566) scale(1.5)">
+      <rect width="32" height="32" rx="7" fill="#0F172A" />
+      <g transform="translate(4, 4) scale(0.75)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+      </g>
+    </g>
+    <g transform="translate(340, 582) scale(1)">
+      <rect width="32" height="32" rx="7" fill="#0F172A" />
+      <g transform="translate(4, 4) scale(0.75)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+      </g>
+    </g>
+    <g transform="translate(404, 598) scale(0.5)">
+      <rect width="32" height="32" rx="7" fill="#0F172A" />
+      <g transform="translate(4, 4) scale(0.75)">
+        <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+        <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+        <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+      </g>
+    </g>
+    <g transform="translate(454, 598) scale(0.5)">
+      <path d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#0F172A" />
+      <path d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#2563EB" />
+      <path d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#0F766E" />
+    </g>
+  </g>
+
+  <g id="layer-palette" inkscape:groupmode="layer" inkscape:label="05-Color-Palette">
+    <text x="652" y="444" fill="#94A3B8" font-family="'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="1.2">COLOR SYSTEM (WCAG AA+ CONTRAST)</text>
+    <rect x="660" y="476" width="136" height="84" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+    <text x="674" y="544" fill="#F8FAFC" font-family="monospace" font-size="13">#0F172A</text>
+    <rect x="816" y="476" width="136" height="84" rx="10" fill="#2563EB" />
+    <text x="830" y="544" fill="#FFFFFF" font-family="monospace" font-size="13">#2563EB</text>
+    <rect x="972" y="476" width="136" height="84" rx="10" fill="#0F766E" />
+    <text x="986" y="544" fill="#FFFFFF" font-family="monospace" font-size="13">#0F766E</text>
+
+    <rect x="660" y="584" width="136" height="84" rx="10" fill="#F8FAFC" />
+    <text x="674" y="652" fill="#0F172A" font-family="monospace" font-size="13">#F8FAFC</text>
+    <rect x="816" y="584" width="136" height="84" rx="10" fill="#60A5FA" />
+    <text x="830" y="652" fill="#0B1120" font-family="monospace" font-size="13">#60A5FA</text>
+    <rect x="972" y="584" width="136" height="84" rx="10" fill="#2DD4BF" />
+    <text x="986" y="652" fill="#0B1120" font-family="monospace" font-size="13">#2DD4BF</text>
+  </g>
+</svg>

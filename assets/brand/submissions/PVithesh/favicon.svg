@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Stupefy Favicon">
+  <title>Stupefy Favicon</title>
+  <rect id="favicon-bg" x="0" y="0" width="32" height="32" rx="7" fill="#0F172A" />
+  <g id="stupefy-mark" transform="translate(4, 4) scale(0.75)">
+    <path id="module-markdown" d="M 10 2 H 26 V 8 H 12 V 11 H 6 V 6 Z" fill="#F8FAFC" />
+    <path id="module-core" d="M 6 13 H 22 L 26 17 V 19 H 10 L 6 15 Z" fill="#60A5FA" />
+    <path id="module-output" d="M 20 21 H 26 V 26 L 22 30 H 6 V 24 H 20 Z" fill="#2DD4BF" />
+  </g>
+</svg>
