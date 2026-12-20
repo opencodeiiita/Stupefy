@@ -39,7 +39,7 @@ export interface ContentHeading {
   /** URL-friendly identifier generated for the heading. */
   id: string;
 }
-/**Stores source data and metadata of the document */
+
 /**
  * Contains original source content and metadata extracted from a document.
  */
