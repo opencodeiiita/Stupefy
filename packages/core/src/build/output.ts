@@ -1,14 +1,27 @@
-﻿import fs from "node:fs/promises";
+import fs from "node:fs/promises";
 import path from "node:path";
 
+/**
+ * Options for preparing the build output directory.
+ */
 export interface PrepareOutputOptions {
+  /** Destination directory for generated build files. */
   outputDir: string;
+  /** Root directory of the project. */
   projectRoot: string;
+  /** Optional content directory protected from output cleanup. */
   contentDir?: string;
+  /** Optional assets directory protected from output cleanup. */
   assetsDir?: string;
+  /** Whether to remove existing output contents. Defaults to true. */
   clean?: boolean;
 }
 
+/**
+ * Resolves a directory path against the supplied root.
+ *
+ * @throws If the path is empty or contains a null character.
+ */
 function resolveDirectory(value: string, field: string, root = process.cwd()): string {
   if (!value.trim() || value.includes("\0")) {
     throw new Error(`Invalid ${field}: ${JSON.stringify(value)}`);
@@ -16,6 +29,9 @@ function resolveDirectory(value: string, field: string, root = process.cwd()): s
   return path.resolve(root, value);
 }
 
+/**
+ * Checks whether a path is equal to or located inside another path.
+ */
 function contains(parent: string, child: string): boolean {
   const relative = path.relative(parent, child);
   return (
@@ -24,10 +40,17 @@ function contains(parent: string, child: string): boolean {
   );
 }
 
+/**
+ * Checks whether either directory contains the other.
+ */
 function overlaps(first: string, second: string): boolean {
   return contains(first, second) || contains(second, first);
 }
 
+/**
+ * Resolves symbolic links, including paths that do not yet exist,
+ * by resolving their nearest existing ancestor.
+ */
 async function resolveRealPath(location: string): Promise<string> {
   try {
     return await fs.realpath(location);
@@ -43,6 +66,12 @@ async function resolveRealPath(location: string): Promise<string> {
   }
 }
 
+/**
+ * Checks the output directory against the project and source directories.
+ *
+ * @throws If the output is a filesystem root, contains the project,
+ * or overlaps a protected source directory.
+ */
 function validateOutput(output: string, project: string, sources: string[]): void {
   if (output === path.parse(output).root || contains(output, project)) {
     throw new Error(`Unsafe outputDir: ${output}`);
@@ -55,6 +84,16 @@ function validateOutput(output: string, project: string, sources: string[]): voi
   }
 }
 
+/**
+ * Validates and prepares the build output directory.
+ *
+ * Creates the directory if needed and removes existing contents
+ * unless the clean option is explicitly disabled.
+ *
+ * @param options - Output directory and source protection settings.
+ * @returns The absolute path of the prepared output directory.
+ * @throws If the output path is invalid, unsafe, or cannot be prepared.
+ */
 export async function prepareOutputDirectory(options: PrepareOutputOptions): Promise<string> {
   const project = resolveDirectory(options.projectRoot, "projectRoot");
   const output = resolveDirectory(options.outputDir, "outputDir", project);
@@ -104,6 +143,18 @@ export async function prepareOutputDirectory(options: PrepareOutputOptions): Pro
   }
 }
 
+/**
+ * Writes generated content to a file inside the output directory.
+ *
+ * Creates missing parent directories and validates the destination
+ * against path traversal and symbolic link escapes.
+ *
+ * @param outputDir - Base directory for generated files.
+ * @param relativePath - Relative destination path within the output directory.
+ * @param content - Text or binary content to write.
+ * @returns The absolute path of the written file.
+ * @throws If the destination is unsafe or the file cannot be written.
+ */
 export async function writeOutputFile(
   outputDir: string,
   relativePath: string,
