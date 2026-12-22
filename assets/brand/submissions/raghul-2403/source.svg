@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1280" height="640" viewBox="0 0 1280 640">
+  <title>Stupefy brand presentation</title>
+  <desc>Editable layered social preview. Original page and forward-chevron identity.</desc>
+  <g inkscape:groupmode="layer" inkscape:label="01 Background" id="background">
+    <rect width="1280" height="640" fill="#131431" />
+    <path d="M0 544H1280V640H0Z" fill="#181A3C" />
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="02 Grid and paper" id="paper">
+    <g stroke="#272A52" stroke-width="1" opacity=".75">
+      <path d="M736 0V640" />
+      <path d="M768 0V640" />
+      <path d="M800 0V640" />
+      <path d="M832 0V640" />
+      <path d="M864 0V640" />
+      <path d="M896 0V640" />
+      <path d="M928 0V640" />
+      <path d="M960 0V640" />
+      <path d="M992 0V640" />
+      <path d="M1024 0V640" />
+      <path d="M1056 0V640" />
+      <path d="M1088 0V640" />
+      <path d="M1120 0V640" />
+      <path d="M1152 0V640" />
+      <path d="M1184 0V640" />
+      <path d="M1216 0V640" />
+      <path d="M1248 0V640" />
+      <path d="M716 0H1280" />
+      <path d="M716 32H1280" />
+      <path d="M716 64H1280" />
+      <path d="M716 96H1280" />
+      <path d="M716 128H1280" />
+      <path d="M716 160H1280" />
+      <path d="M716 192H1280" />
+      <path d="M716 224H1280" />
+      <path d="M716 256H1280" />
+      <path d="M716 288H1280" />
+      <path d="M716 320H1280" />
+      <path d="M716 352H1280" />
+      <path d="M716 384H1280" />
+      <path d="M716 416H1280" />
+      <path d="M716 448H1280" />
+      <path d="M716 480H1280" />
+      <path d="M716 512H1280" />
+      <path d="M716 544H1280" />
+      <path d="M716 576H1280" />
+      <path d="M716 608H1280" />
+      <path d="M716 640H1280" />
+    </g>
+    <g transform="rotate(-6 984 315)">
+      <rect x="803" y="102" width="371" height="455" rx="25" fill="#23254F" stroke="#444B80" stroke-width="2" />
+      <rect x="781" y="80" width="371" height="455" rx="25" fill="#1B1E43" stroke="#626DA9" stroke-width="2" />
+      <path d="M782 145H1151" stroke="#444B80" stroke-width="2" />
+      <circle cx="810" cy="112" r="5" fill="#64E3C6" />
+      <circle cx="828" cy="112" r="5" fill="#BFCBFF" />
+      <circle cx="846" cy="112" r="5" fill="#626DA9" />
+      <rect x="837" y="188" width="259" height="259" rx="32" fill="#131431" stroke="#404678" stroke-width="2" />
+      <g transform="translate(840 191) scale(4)">
+        <g aria-label="Page and forward chevron">
+          <path fill="#BFCBFF" d="M10 10H36L28 18H18V46H36L28 54H10Z" />
+          <path fill="#64E3C6" d="M31 20H41L53 32L41 44H31L43 32Z" />
+        </g>
+      </g>
+      <path d="M845 478H1036M845 491H994" stroke="#626DA9" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="03 Wordmark" id="wordmark" transform="translate(80 192) scale(1.75)">
+    <g transform="translate(0 12)">
+      <g aria-label="Page and forward chevron">
+        <path fill="#BFCBFF" d="M10 10H36L28 18H18V46H36L28 54H10Z" />
+        <path fill="#64E3C6" d="M31 20H41L53 32L41 44H31L43 32Z" />
+      </g>
+    </g>
+    <g fill="none" stroke="#BFCBFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-label="Custom Stupefy lettering">
+      <path transform="translate(0 0)" aria-label="S" d="M101 26C97 22 92 20 86 20C77 20 72 25 72 32C72 39 78 42 87 44C96 46 101 49 101 56C101 63 95 67 86 67C79 67 73 64 69 59" />
+      <path transform="translate(2 0)" aria-label="t" d="M122 26V55Q122 65 132 65H135M114 37H135" />
+      <path transform="translate(6 0)" aria-label="u" d="M145 37V54Q145 65 156 65Q168 65 168 53V37" />
+      <path transform="translate(12 0)" aria-label="p" d="M182 77V37M182 45Q186 36 196 36Q208 36 208 51Q208 65 196 65Q186 65 182 56" />
+      <path transform="translate(20 0)" aria-label="e" d="M240 58Q235 65 226 65Q213 65 213 51Q213 36 227 36Q241 36 241 50H214" />
+      <path transform="translate(28 0)" aria-label="f" d="M252 65V32Q252 21 262 21H267M246 37H265" />
+      <path transform="translate(35 0)" aria-label="y" d="M272 37L284 63M301 37L282 76Q279 81 272 81" />
+    </g>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="04 Copy" id="copy" font-family="Arial, sans-serif">
+    <text x="84" y="102" fill="#64E3C6" font-size="17" font-weight="700" letter-spacing="3">STUPEFY / BRAND IDENTITY</text>
+    <path d="M84 133H670" stroke="#404678" stroke-width="2" />
+    <text x="84" y="436" fill="#F2F4FF" font-size="39" font-weight="700">Write in Markdown.</text>
+    <text x="84" y="485" fill="#BFCBFF" font-size="39">Publish beautifully.</text>
+    <text x="84" y="599" fill="#BFCBFF" font-size="16" letter-spacing="2">STATIC SITE GENERATOR</text>
+    <text x="1185" y="599" text-anchor="end" fill="#64E3C6" font-size="16" letter-spacing="2">OPENCODE ’26</text>
+  </g>
+</svg>

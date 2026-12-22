@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stupefy favicon">
+  <title>Stupefy favicon</title>
+  <rect width="64" height="64" rx="15" fill="#131431" />
+  <g transform="translate(3.2 3.2) scale(.9)">
+    <g aria-label="Page and forward chevron">
+      <path fill="#BFCBFF" d="M10 10H36L28 18H18V46H36L28 54H10Z" />
+      <path fill="#64E3C6" d="M31 20H41L53 32L41 44H31L43 32Z" />
+    </g>
+  </g>
+</svg>
