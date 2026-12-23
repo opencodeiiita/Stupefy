@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Stupefy Brand Identity Editable Master Source">
+  <title>Stupefy — Visual Identity Master Source</title>
+
+  <!-- =================================================================== -->
+  <!-- STUPEFY VISUAL IDENTITY — EDITABLE NATIVE VECTOR SOURCE             -->
+  <!-- Grid: 64x64 mark artboard | 4px / 8px construction increments       -->
+  <!-- Colors: Slate Ink (#0F172A / #F8FAFC) + Editorial Indigo (#4F46E5)  -->
+  <!-- =================================================================== -->
+
+  <!-- LAYER 1: Artboard Backgrounds -->
+  <g id="layer-artboards">
+    <!-- Light Canvas -->
+    <rect id="artboard-light" x="0" y="0" width="960" height="320" fill="#FFFFFF" />
+    <!-- Dark Canvas -->
+    <rect id="artboard-dark" x="0" y="320" width="960" height="320" fill="#0B0F19" />
+    <!-- Center Divider -->
+    <line x1="0" y1="320" x2="960" y2="320" stroke="#CBD5E1" stroke-width="1" />
+  </g>
+
+  <!-- LAYER 2: Construction Grid & Clear-Space Guides (Light Mark) -->
+  <g id="layer-construction-guides" transform="translate(64, 96)">
+    <!-- Clear-space boundary (0.5x mark width = 24px around 48px core) -->
+    <rect x="-16" y="-16" width="160" height="160" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4" />
+    <!-- 64x64 artboard scaled 2x (128x128) -->
+    <rect x="0" y="0" width="128" height="128" fill="none" stroke="#CBD5E1" stroke-width="1" />
+    <!-- 8-unit inner margin guides (16px at 2x) -->
+    <line x1="16" y1="0" x2="16" y2="128" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="112" y1="0" x2="112" y2="128" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="0" y1="16" x2="128" y2="16" stroke="#E2E8F0" stroke-width="1" />
+    <line x1="0" y1="112" x2="128" y2="112" stroke="#E2E8F0" stroke-width="1" />
+  </g>
+
+  <!-- LAYER 3: Standalone Logo Marks (2x scale = 128x128) -->
+  <g id="layer-marks">
+    <!-- Light-Mode Standalone Mark -->
+    <g id="mark-light" transform="translate(64, 96) scale(2)">
+      <rect id="spine-light" x="8" y="8" width="14" height="48" rx="3" fill="#0F172A" />
+      <rect id="heading-light" x="28" y="8" width="28" height="14" rx="3" fill="#0F172A" />
+      <path id="quadrant-light" d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#4F46E5" />
+    </g>
+
+    <!-- Dark-Mode Standalone Mark -->
+    <g id="mark-dark" transform="translate(64, 416) scale(2)">
+      <rect id="spine-dark" x="8" y="8" width="14" height="48" rx="3" fill="#F8FAFC" />
+      <rect id="heading-dark" x="28" y="8" width="28" height="14" rx="3" fill="#F8FAFC" />
+      <path id="quadrant-dark" d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#818CF8" />
+    </g>
+  </g>
+
+  <!-- LAYER 4: Wordmark Lockups (1.5x scale) -->
+  <g id="layer-wordmarks">
+    <!-- Light-Mode Wordmark -->
+    <g id="wordmark-light" transform="translate(272, 112) scale(1.5)">
+      <rect x="8" y="8" width="14" height="48" rx="3" fill="#0F172A" />
+      <rect x="28" y="8" width="28" height="14" rx="3" fill="#0F172A" />
+      <path d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#4F46E5" />
+      <text
+        x="74"
+        y="33"
+        dominant-baseline="central"
+        fill="#0F172A"
+        font-family="Inter, 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif"
+        font-size="38"
+        font-weight="700"
+        letter-spacing="-0.025em"
+      >Stupefy</text>
+    </g>
+
+    <!-- Dark-Mode Wordmark -->
+    <g id="wordmark-dark" transform="translate(272, 432) scale(1.5)">
+      <rect x="8" y="8" width="14" height="48" rx="3" fill="#F8FAFC" />
+      <rect x="28" y="8" width="28" height="14" rx="3" fill="#F8FAFC" />
+      <path d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#818CF8" />
+      <text
+        x="74"
+        y="33"
+        dominant-baseline="central"
+        fill="#F8FAFC"
+        font-family="Inter, 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif"
+        font-size="38"
+        font-weight="700"
+        letter-spacing="-0.025em"
+      >Stupefy</text>
+    </g>
+  </g>
+
+  <!-- LAYER 5: Favicon & Color Palette Swatches -->
+  <g id="layer-specimens">
+    <!-- Favicon 64x64 -->
+    <g id="specimen-favicon" transform="translate(740, 96)">
+      <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A" />
+      <g transform="translate(8, 8) scale(0.75)">
+        <rect x="8" y="8" width="14" height="48" rx="3" fill="#F8FAFC" />
+        <rect x="28" y="8" width="28" height="14" rx="3" fill="#F8FAFC" />
+        <path d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#818CF8" />
+      </g>
+    </g>
+
+    <!-- Light Palette Swatches -->
+    <g id="palette-light" transform="translate(740, 192)">
+      <rect x="0" y="0" width="40" height="40" rx="6" fill="#0F172A" />
+      <rect x="52" y="0" width="40" height="40" rx="6" fill="#4F46E5" />
+      <rect x="104" y="0" width="40" height="40" rx="6" fill="#475569" />
+    </g>
+
+    <!-- Dark Palette Swatches -->
+    <g id="palette-dark" transform="translate(740, 460)">
+      <rect x="0" y="0" width="40" height="40" rx="6" fill="#F8FAFC" />
+      <rect x="52" y="0" width="40" height="40" rx="6" fill="#818CF8" />
+      <rect x="104" y="0" width="40" height="40" rx="6" fill="#94A3B8" />
+    </g>
+  </g>
+</svg>

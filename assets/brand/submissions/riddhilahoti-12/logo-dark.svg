@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stupefy logo mark (dark background)">
+  <title>Stupefy</title>
+  <!-- Left editorial spine / document column -->
+  <rect x="8" y="8" width="14" height="48" rx="3" fill="#F8FAFC" />
+  <!-- Top-right Markdown heading bar -->
+  <rect x="28" y="8" width="28" height="14" rx="3" fill="#F8FAFC" />
+  <!-- Bottom-right published folio quadrant -->
+  <path d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#818CF8" />
+</svg>
