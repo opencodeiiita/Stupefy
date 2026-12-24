@@ -25,7 +25,11 @@ export function createProgram(): Command {
   program
     .name("stupefy")
     .description("A CLI tool for Stupefy")
-    .version(packageJson.version, "-V, --version");
+    .version(packageJson.version, "-V, --version")
+    .option("-v, --verbose", "Enable verbose logging")
+    .option("-q, --quiet", "Suppress non-error output")
+    .option("-c, --config <path>", "Path to a Stupefy configuration file")
+    .option("--cwd <path>", "Working directory to run the command in");
 
   program.addHelpText("beforeAll", "\nWelcome to Stupefy!\n");
 
