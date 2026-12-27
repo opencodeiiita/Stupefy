@@ -45,3 +45,4 @@ export function formatBuildResult(result: BuildResult, options: BuildFormatOptio
   }
   return lines.join("\n");
 }
+export * from "./logger.js";
