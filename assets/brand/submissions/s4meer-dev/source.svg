@@ -1,0 +1,562 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1200 1080" width="1200" height="1080" fill="none">
+  <defs>
+    <radialGradient id="src-light-aura-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.22" />
+      <stop offset="32%" stop-color="#F59E0B" stop-opacity="0.11" />
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.035" />
+      <stop offset="82%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="src-light-shadow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.09" />
+      <stop offset="85%" stop-color="#1E1B4B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="src-light-glass-shell" x1="16%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#3730A3" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F0D29" />
+    </linearGradient>
+    <linearGradient id="src-light-left-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="src-light-right-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09071C" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#060412" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="src-light-pedestal-bevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#3730A3" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#120E33" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="src-light-spell-liquid" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="22%" stop-color="#FB7185" />
+      <stop offset="62%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+    <radialGradient id="src-light-inner-glow" cx="44%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.52" />
+      <stop offset="52%" stop-color="#FB7185" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="src-light-liquid-depth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#4C0519" stop-opacity="0.44" />
+    </linearGradient>
+    <linearGradient id="src-light-meniscus-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="46%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="src-light-caustic-bounce" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="src-light-bubble-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </radialGradient>
+    <linearGradient id="src-light-collar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F" />
+      <stop offset="22%" stop-color="#F59E0B" />
+      <stop offset="39%" stop-color="#FFFBEB" />
+      <stop offset="68%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="src-light-nib-lit" x1="12%" y1="0%" x2="96%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="32%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="src-light-nib-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="54%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+    <linearGradient id="src-light-arc-back" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.94" />
+      <stop offset="58%" stop-color="#E11D48" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="src-light-arc-front" x1="0%" y1="55%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#BE123C" />
+      <stop offset="38%" stop-color="#F43F5E" />
+      <stop offset="72%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FEF08A" />
+    </linearGradient>
+    <linearGradient id="src-light-spark-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="46%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="src-light-spark-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" />
+      <stop offset="52%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <clipPath id="src-light-chamber-clip">
+      <path d="M 206 244 L 306 244 L 362 284 L 376 348 L 344 420 L 168 420 L 136 348 L 150 284 Z" />
+    </clipPath>
+    <radialGradient id="src-dark-aura-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.22" />
+      <stop offset="32%" stop-color="#F59E0B" stop-opacity="0.11" />
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.035" />
+      <stop offset="82%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="src-dark-shadow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.09" />
+      <stop offset="85%" stop-color="#1E1B4B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="src-dark-glass-shell" x1="16%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#4338CA" />
+      <stop offset="50%" stop-color="#231B5B" />
+      <stop offset="100%" stop-color="#120E36" />
+    </linearGradient>
+    <linearGradient id="src-dark-left-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="src-dark-right-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16113D" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="src-dark-pedestal-bevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#1E1954" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="src-dark-spell-liquid" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="22%" stop-color="#FB7185" />
+      <stop offset="62%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+    <radialGradient id="src-dark-inner-glow" cx="44%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.52" />
+      <stop offset="52%" stop-color="#FB7185" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="src-dark-liquid-depth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#4C0519" stop-opacity="0.44" />
+    </linearGradient>
+    <linearGradient id="src-dark-meniscus-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="46%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="src-dark-caustic-bounce" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="src-dark-bubble-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </radialGradient>
+    <linearGradient id="src-dark-collar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F" />
+      <stop offset="22%" stop-color="#F59E0B" />
+      <stop offset="39%" stop-color="#FFFBEB" />
+      <stop offset="68%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="src-dark-nib-lit" x1="12%" y1="0%" x2="96%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="32%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="src-dark-nib-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="54%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+    <linearGradient id="src-dark-arc-back" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.94" />
+      <stop offset="58%" stop-color="#E11D48" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="src-dark-arc-front" x1="0%" y1="55%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#BE123C" />
+      <stop offset="38%" stop-color="#F43F5E" />
+      <stop offset="72%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FEF08A" />
+    </linearGradient>
+    <linearGradient id="src-dark-spark-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="46%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="src-dark-spark-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" />
+      <stop offset="52%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <clipPath id="src-dark-chamber-clip">
+      <path d="M 206 244 L 306 244 L 362 284 L 376 348 L 344 420 L 168 420 L 136 348 L 150 284 Z" />
+    </clipPath>
+    <linearGradient id="src-dark-word-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7" />
+      <stop offset="62%" stop-color="#FDE68A" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="src-light-word-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#312E81" />
+      <stop offset="55%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#090814" />
+    </linearGradient>
+  </defs>
+  <g id="layer-backgrounds" inkscape:groupmode="layer" inkscape:label="Artboard Backgrounds">
+    <rect x="0" y="0" width="600" height="600" fill="#FFFFFF" />
+    <rect x="600" y="0" width="600" height="600" fill="#090814" />
+    <rect x="0" y="600" width="1200" height="240" fill="#FAF8F5" />
+    <rect x="0" y="840" width="1200" height="240" fill="#090814" />
+  </g>
+  <g id="layer-emblem-light" inkscape:groupmode="layer" inkscape:label="Emblem Light" transform="translate(44, 44)">
+  <g id="contact-shadow">
+    <ellipse cx="256" cy="468" rx="134" ry="18" fill="url(#src-light-shadow-grad)" />
+  </g>
+
+  <g id="arcane-arc-back">
+    <path d="M 92 240 C 90 184 220 144 398 164 C 350 156 218 168 110 232 C 102 237 96 244 92 240 Z" fill="url(#src-light-arc-back)" />
+  </g>
+
+  <g id="crystal-inkwell-vessel">
+    <path d="M 192 226 L 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-light-glass-shell)" stroke="#1E1B4B" stroke-opacity="0.95" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 192 226 L 216 226 L 184 278 L 172 348 L 194 436 L 204 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-light-left-prism)" />
+    <path d="M 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 310 456 L 322 436 L 348 348 L 332 278 L 298 226 Z"
+          fill="url(#src-light-right-prism)" />
+    <path d="M 152 436 L 360 436 L 340 456 L 172 456 Z" fill="url(#src-light-pedestal-bevel)" />
+    <path d="M 156 436 L 356 436" stroke="#4F46E5" stroke-opacity="0.48" stroke-width="2.6" />
+    <path d="M 134 278 L 192 229" stroke="#E0E7FF" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round" />
+    <path d="M 378 278 L 322 229" stroke="#A5B4FC" stroke-opacity="0.24" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <g id="molten-spell-core" clip-path="url(#src-light-chamber-clip)">
+    <rect x="130" y="240" width="252" height="185" fill="#120B2B" opacity="0.62" />
+    <path d="M 132 294 Q 194 274 256 290 T 380 286 L 380 426 L 132 426 Z" fill="url(#src-light-spell-liquid)" />
+    <ellipse cx="242" cy="346" rx="108" ry="86" fill="url(#src-light-inner-glow)" />
+    <ellipse cx="256" cy="290" rx="108" ry="13" fill="url(#src-light-meniscus-grad)" opacity="0.95" />
+    <path d="M 152 336 Q 214 318 264 342 T 364 334 L 352 422 L 160 422 Z" fill="url(#src-light-liquid-depth)" />
+    <path d="M 178 416 Q 256 406 334 416" stroke="url(#src-light-caustic-bounce)" stroke-width="5" stroke-linecap="round" />
+    <circle cx="216" cy="364" r="11" fill="url(#src-light-bubble-grad)" opacity="0.94" />
+    <circle cx="212.5" cy="360.5" r="3.4" fill="#FFFBEB" opacity="0.96" />
+    <circle cx="290" cy="338" r="7.5" fill="url(#src-light-bubble-grad)" opacity="0.90" />
+    <circle cx="287.5" cy="335.5" r="2.3" fill="#FFFBEB" opacity="0.94" />
+    <circle cx="246" cy="396" r="5" fill="#FDE68A" opacity="0.78" />
+  </g>
+
+  <g id="glass-specular-highlights">
+    <path d="M 148 286 L 178 264 L 160 352 L 136 350 Z" fill="#FFFFFF" opacity="0.32" />
+    <path d="M 184 260 L 196 252 L 182 320 L 172 320 Z" fill="#E0E7FF" opacity="0.24" />
+    <path d="M 332 262 L 352 280 L 368 344 L 356 344 Z" fill="#C7D2FE" opacity="0.08" />
+  </g>
+
+  <g id="collar-cast-shadow">
+    <path d="M 186 234 L 326 234 L 336 244 L 176 244 Z" fill="#060412" opacity="0.54" />
+  </g>
+
+  <g id="brass-collar-ring">
+    <path d="M 182 204 Q 256 195 330 204 L 334 220 Q 256 229 178 220 Z"
+          fill="url(#src-light-collar-gold)" stroke="#78350F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 180 220 Q 256 229 332 220 L 322 237 Q 256 244 190 237 Z"
+          fill="url(#src-light-collar-gold)" stroke="#78350F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 192 207 Q 256 200 320 207" stroke="#FFFBEB" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <g id="sculpted-gold-nib">
+    <path d="M 256 38 C 242 86 206 122 182 152 C 194 172 202 188 206 205 L 256 205 Z"
+          fill="url(#src-light-nib-lit)" stroke="#78350F" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 256 38 C 270 86 306 122 330 152 C 318 172 310 188 306 205 L 256 205 Z"
+          fill="url(#src-light-nib-shade)" stroke="#78350F" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 254.5 46 L 254.5 203" stroke="#FFFBEB" stroke-width="2" opacity="0.72" />
+    <path d="M 256 44 L 256 204" stroke="#78350F" stroke-width="1.8" opacity="0.58" />
+    <path d="M 256 54 L 256 124" stroke="#1E1B4B" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M 256 116 L 270 133 L 256 150 L 242 133 Z"
+          fill="url(#src-light-spell-liquid)" stroke="#1E1B4B" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="253" cy="129.5" r="2.8" fill="#FFFBEB" opacity="0.94" />
+  </g>
+
+  <g id="arcane-arc-front">
+    <path d="M 92 238 C 90 274 156 298 256 278 C 336 262 400 218 424 172 C 386 220 322 256 244 268 C 154 282 108 258 106 232 C 102 225 94 227 92 238 Z"
+          fill="url(#src-light-arc-front)" />
+    <path d="M 122 256 C 174 280 288 274 396 200"
+          stroke="#FFFBEB" stroke-opacity="0.70" stroke-width="2.1" stroke-linecap="round" />
+  </g>
+
+  <g id="spell-burst-sparks">
+    <path d="M 392 64 Q 396.62 101.38 434 106 Q 396.62 110.62 392 148 Q 387.38 110.62 350 106 Q 387.38 101.38 392 64 Z" fill="url(#src-light-spark-gold)" stroke="#92400E" stroke-width="1.4" />
+    <circle cx="392" cy="106" r="7.5" fill="#FFFBEB" />
+    <path d="M 120 118 Q 123.15 142.85 148 146 Q 123.15 149.15 120 174 Q 116.85 149.15 92 146 Q 116.85 142.85 120 118 Z" fill="url(#src-light-spark-crimson)" />
+    <circle cx="120" cy="146" r="4.5" fill="#FFF1F2" />
+    <path d="M 402 286 Q 404.1 301.9 420 304 Q 404.1 306.1 402 322 Q 399.9 306.1 384 304 Q 399.9 301.9 402 286 Z" fill="url(#src-light-spark-gold)" stroke="#92400E" stroke-width="1.4" opacity="0.96" />
+  </g>
+  </g>
+  <g id="layer-emblem-dark" inkscape:groupmode="layer" inkscape:label="Emblem Dark" transform="translate(644, 44)">
+  <g id="ambient-glow">
+    <ellipse cx="256" cy="276" rx="194" ry="184" fill="url(#src-dark-aura-grad)" />
+  </g>
+
+  <g id="arcane-arc-back">
+    <path d="M 92 240 C 90 184 220 144 398 164 C 350 156 218 168 110 232 C 102 237 96 244 92 240 Z" fill="url(#src-dark-arc-back)" />
+  </g>
+
+  <g id="crystal-inkwell-vessel">
+    <path d="M 192 226 L 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-dark-glass-shell)" stroke="#A5B4FC" stroke-opacity="0.78" stroke-width="3.4" stroke-linejoin="round" />
+    <path d="M 192 226 L 216 226 L 184 278 L 172 348 L 194 436 L 204 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-dark-left-prism)" />
+    <path d="M 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 310 456 L 322 436 L 348 348 L 332 278 L 298 226 Z"
+          fill="url(#src-dark-right-prism)" />
+    <path d="M 152 436 L 360 436 L 340 456 L 172 456 Z" fill="url(#src-dark-pedestal-bevel)" />
+    <path d="M 156 436 L 356 436" stroke="#C7D2FE" stroke-opacity="0.72" stroke-width="2.6" />
+    <path d="M 134 278 L 192 229" stroke="#E0E7FF" stroke-opacity="0.52" stroke-width="2" stroke-linecap="round" />
+    <path d="M 378 278 L 322 229" stroke="#A5B4FC" stroke-opacity="0.44" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <g id="molten-spell-core" clip-path="url(#src-dark-chamber-clip)">
+    <rect x="130" y="240" width="252" height="185" fill="#120B2B" opacity="0.62" />
+    <path d="M 132 294 Q 194 274 256 290 T 380 286 L 380 426 L 132 426 Z" fill="url(#src-dark-spell-liquid)" />
+    <ellipse cx="242" cy="346" rx="108" ry="86" fill="url(#src-dark-inner-glow)" />
+    <ellipse cx="256" cy="290" rx="108" ry="13" fill="url(#src-dark-meniscus-grad)" opacity="0.95" />
+    <path d="M 152 336 Q 214 318 264 342 T 364 334 L 352 422 L 160 422 Z" fill="url(#src-dark-liquid-depth)" />
+    <path d="M 178 416 Q 256 406 334 416" stroke="url(#src-dark-caustic-bounce)" stroke-width="5" stroke-linecap="round" />
+    <circle cx="216" cy="364" r="11" fill="url(#src-dark-bubble-grad)" opacity="0.94" />
+    <circle cx="212.5" cy="360.5" r="3.4" fill="#FFFBEB" opacity="0.96" />
+    <circle cx="290" cy="338" r="7.5" fill="url(#src-dark-bubble-grad)" opacity="0.90" />
+    <circle cx="287.5" cy="335.5" r="2.3" fill="#FFFBEB" opacity="0.94" />
+    <circle cx="246" cy="396" r="5" fill="#FDE68A" opacity="0.78" />
+  </g>
+
+  <g id="glass-specular-highlights">
+    <path d="M 148 286 L 178 264 L 160 352 L 136 350 Z" fill="#FFFFFF" opacity="0.28" />
+    <path d="M 184 260 L 196 252 L 182 320 L 172 320 Z" fill="#E0E7FF" opacity="0.22" />
+    <path d="M 332 262 L 352 280 L 368 344 L 356 344 Z" fill="#C7D2FE" opacity="0.14" />
+  </g>
+
+  <g id="collar-cast-shadow">
+    <path d="M 186 234 L 326 234 L 336 244 L 176 244 Z" fill="#060412" opacity="0.54" />
+  </g>
+
+  <g id="brass-collar-ring">
+    <path d="M 182 204 Q 256 195 330 204 L 334 220 Q 256 229 178 220 Z"
+          fill="url(#src-dark-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 180 220 Q 256 229 332 220 L 322 237 Q 256 244 190 237 Z"
+          fill="url(#src-dark-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 192 207 Q 256 200 320 207" stroke="#FFFBEB" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <g id="sculpted-gold-nib">
+    <path d="M 256 38 C 242 86 206 122 182 152 C 194 172 202 188 206 205 L 256 205 Z"
+          fill="url(#src-dark-nib-lit)" stroke="#92400E" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 256 38 C 270 86 306 122 330 152 C 318 172 310 188 306 205 L 256 205 Z"
+          fill="url(#src-dark-nib-shade)" stroke="#92400E" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 254.5 46 L 254.5 203" stroke="#FFFBEB" stroke-width="2" opacity="0.72" />
+    <path d="M 256 44 L 256 204" stroke="#78350F" stroke-width="1.8" opacity="0.58" />
+    <path d="M 256 54 L 256 124" stroke="#1E1B4B" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M 256 116 L 270 133 L 256 150 L 242 133 Z"
+          fill="url(#src-dark-spell-liquid)" stroke="#1E1B4B" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="253" cy="129.5" r="2.8" fill="#FFFBEB" opacity="0.94" />
+  </g>
+
+  <g id="arcane-arc-front">
+    <path d="M 92 238 C 90 274 156 298 256 278 C 336 262 400 218 424 172 C 386 220 322 256 244 268 C 154 282 108 258 106 232 C 102 225 94 227 92 238 Z"
+          fill="url(#src-dark-arc-front)" />
+    <path d="M 122 256 C 174 280 288 274 396 200"
+          stroke="#FFFBEB" stroke-opacity="0.70" stroke-width="2.1" stroke-linecap="round" />
+  </g>
+
+  <g id="spell-burst-sparks">
+    <path d="M 392 64 Q 396.62 101.38 434 106 Q 396.62 110.62 392 148 Q 387.38 110.62 350 106 Q 387.38 101.38 392 64 Z" fill="url(#src-dark-spark-gold)" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1.2" />
+    <circle cx="392" cy="106" r="7.5" fill="#FFFBEB" />
+    <path d="M 120 118 Q 123.15 142.85 148 146 Q 123.15 149.15 120 174 Q 116.85 149.15 92 146 Q 116.85 142.85 120 118 Z" fill="url(#src-dark-spark-crimson)" />
+    <circle cx="120" cy="146" r="4.5" fill="#FFF1F2" />
+    <path d="M 402 286 Q 404.1 301.9 420 304 Q 404.1 306.1 402 322 Q 399.9 306.1 384 304 Q 399.9 301.9 402 286 Z" fill="url(#src-dark-spark-gold)" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1.2" opacity="0.96" />
+  </g>
+  </g>
+  <g id="layer-wordmark-light" inkscape:groupmode="layer" inkscape:label="Wordmark Light" transform="translate(120, 580)">
+    <g id="wm-light-mark" transform="translate(24, 16) scale(0.485)">
+  <g id="contact-shadow">
+    <ellipse cx="256" cy="468" rx="134" ry="18" fill="url(#src-light-shadow-grad)" />
+  </g>
+
+  <g id="arcane-arc-back">
+    <path d="M 92 240 C 90 184 220 144 398 164 C 350 156 218 168 110 232 C 102 237 96 244 92 240 Z" fill="url(#src-light-arc-back)" />
+  </g>
+
+  <g id="crystal-inkwell-vessel">
+    <path d="M 192 226 L 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-light-glass-shell)" stroke="#1E1B4B" stroke-opacity="0.95" stroke-width="3.2" stroke-linejoin="round" />
+    <path d="M 192 226 L 216 226 L 184 278 L 172 348 L 194 436 L 204 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-light-left-prism)" />
+    <path d="M 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 310 456 L 322 436 L 348 348 L 332 278 L 298 226 Z"
+          fill="url(#src-light-right-prism)" />
+    <path d="M 152 436 L 360 436 L 340 456 L 172 456 Z" fill="url(#src-light-pedestal-bevel)" />
+    <path d="M 156 436 L 356 436" stroke="#4F46E5" stroke-opacity="0.48" stroke-width="2.6" />
+    <path d="M 134 278 L 192 229" stroke="#E0E7FF" stroke-opacity="0.42" stroke-width="2" stroke-linecap="round" />
+    <path d="M 378 278 L 322 229" stroke="#A5B4FC" stroke-opacity="0.24" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <g id="molten-spell-core" clip-path="url(#src-light-chamber-clip)">
+    <rect x="130" y="240" width="252" height="185" fill="#120B2B" opacity="0.62" />
+    <path d="M 132 294 Q 194 274 256 290 T 380 286 L 380 426 L 132 426 Z" fill="url(#src-light-spell-liquid)" />
+    <ellipse cx="242" cy="346" rx="108" ry="86" fill="url(#src-light-inner-glow)" />
+    <ellipse cx="256" cy="290" rx="108" ry="13" fill="url(#src-light-meniscus-grad)" opacity="0.95" />
+    <path d="M 152 336 Q 214 318 264 342 T 364 334 L 352 422 L 160 422 Z" fill="url(#src-light-liquid-depth)" />
+    <path d="M 178 416 Q 256 406 334 416" stroke="url(#src-light-caustic-bounce)" stroke-width="5" stroke-linecap="round" />
+    <circle cx="216" cy="364" r="11" fill="url(#src-light-bubble-grad)" opacity="0.94" />
+    <circle cx="212.5" cy="360.5" r="3.4" fill="#FFFBEB" opacity="0.96" />
+    <circle cx="290" cy="338" r="7.5" fill="url(#src-light-bubble-grad)" opacity="0.90" />
+    <circle cx="287.5" cy="335.5" r="2.3" fill="#FFFBEB" opacity="0.94" />
+    <circle cx="246" cy="396" r="5" fill="#FDE68A" opacity="0.78" />
+  </g>
+
+  <g id="glass-specular-highlights">
+    <path d="M 148 286 L 178 264 L 160 352 L 136 350 Z" fill="#FFFFFF" opacity="0.32" />
+    <path d="M 184 260 L 196 252 L 182 320 L 172 320 Z" fill="#E0E7FF" opacity="0.24" />
+    <path d="M 332 262 L 352 280 L 368 344 L 356 344 Z" fill="#C7D2FE" opacity="0.08" />
+  </g>
+
+  <g id="collar-cast-shadow">
+    <path d="M 186 234 L 326 234 L 336 244 L 176 244 Z" fill="#060412" opacity="0.54" />
+  </g>
+
+  <g id="brass-collar-ring">
+    <path d="M 182 204 Q 256 195 330 204 L 334 220 Q 256 229 178 220 Z"
+          fill="url(#src-light-collar-gold)" stroke="#78350F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 180 220 Q 256 229 332 220 L 322 237 Q 256 244 190 237 Z"
+          fill="url(#src-light-collar-gold)" stroke="#78350F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 192 207 Q 256 200 320 207" stroke="#FFFBEB" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <g id="sculpted-gold-nib">
+    <path d="M 256 38 C 242 86 206 122 182 152 C 194 172 202 188 206 205 L 256 205 Z"
+          fill="url(#src-light-nib-lit)" stroke="#78350F" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 256 38 C 270 86 306 122 330 152 C 318 172 310 188 306 205 L 256 205 Z"
+          fill="url(#src-light-nib-shade)" stroke="#78350F" stroke-width="2.8" stroke-linejoin="round" />
+    <path d="M 254.5 46 L 254.5 203" stroke="#FFFBEB" stroke-width="2" opacity="0.72" />
+    <path d="M 256 44 L 256 204" stroke="#78350F" stroke-width="1.8" opacity="0.58" />
+    <path d="M 256 54 L 256 124" stroke="#1E1B4B" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M 256 116 L 270 133 L 256 150 L 242 133 Z"
+          fill="url(#src-light-spell-liquid)" stroke="#1E1B4B" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="253" cy="129.5" r="2.8" fill="#FFFBEB" opacity="0.94" />
+  </g>
+
+  <g id="arcane-arc-front">
+    <path d="M 92 238 C 90 274 156 298 256 278 C 336 262 400 218 424 172 C 386 220 322 256 244 268 C 154 282 108 258 106 232 C 102 225 94 227 92 238 Z"
+          fill="url(#src-light-arc-front)" />
+    <path d="M 122 256 C 174 280 288 274 396 200"
+          stroke="#FFFBEB" stroke-opacity="0.70" stroke-width="2.1" stroke-linecap="round" />
+  </g>
+
+  <g id="spell-burst-sparks">
+    <path d="M 392 64 Q 396.62 101.38 434 106 Q 396.62 110.62 392 148 Q 387.38 110.62 350 106 Q 387.38 101.38 392 64 Z" fill="url(#src-light-spark-gold)" stroke="#92400E" stroke-width="1.4" />
+    <circle cx="392" cy="106" r="7.5" fill="#FFFBEB" />
+    <path d="M 120 118 Q 123.15 142.85 148 146 Q 123.15 149.15 120 174 Q 116.85 149.15 92 146 Q 116.85 142.85 120 118 Z" fill="url(#src-light-spark-crimson)" />
+    <circle cx="120" cy="146" r="4.5" fill="#FFF1F2" />
+    <path d="M 402 286 Q 404.1 301.9 420 304 Q 404.1 306.1 402 322 Q 399.9 306.1 384 304 Q 399.9 301.9 402 286 Z" fill="url(#src-light-spark-gold)" stroke="#92400E" stroke-width="1.4" opacity="0.96" />
+  </g>
+    </g>
+    <g id="wm-light-text" transform="translate(296, 62) scale(1.62)">
+      <path d="M31.752 81.256C28.6533 81.256 26.0773 80.7893 24.024 79.856C22.008 78.9227 20.4213 77.9893 19.264 77.056C18.1067 76.0853 17.304 75.6 16.856 75.6C16.4453 75.6 15.8293 75.9173 15.008 76.552C14.1867 77.1493 13.272 77.8587 12.264 78.68C11.2933 79.464 10.36 80.1547 9.464 80.752C8.60533 81.3867 7.93333 81.704 7.448 81.704C7.14933 81.704 6.81333 81.5733 6.44 81.312C6.104 81.0507 5.89867 80.7147 5.824 80.304L2.128 52.696C2.09067 52.36 2.09067 52.1173 2.128 51.968C2.16533 51.7813 2.25867 51.6693 2.408 51.632C2.55733 51.5573 2.70667 51.576 2.856 51.688C3.04267 51.7627 3.192 51.912 3.304 52.136C7.41067 59.752 11.032 65.5573 14.168 69.552C17.3413 73.5093 20.1787 76.216 22.68 77.672C25.1813 79.0907 27.5333 79.8 29.736 79.8C33.2453 79.8 36.0453 78.904 38.136 77.112C40.264 75.2827 41.328 72.4267 41.328 68.544C41.328 65.9307 40.8427 63.6347 39.872 61.656C38.9013 59.64 37.2773 57.848 35 56.28C32.7227 54.712 29.624 53.2933 25.704 52.024C19.4693 49.9333 14.4667 47.5627 10.696 44.912C6.92533 42.2613 4.2 39.2747 2.52 35.952C0.84 32.6293 0 28.8773 0 24.696C0 19.9547 1.232 15.7733 3.696 12.152C6.19733 8.53067 9.688 5.712 14.168 3.696C18.648 1.64267 23.8747 0.616001 29.848 0.616001C32.4613 0.616001 34.664 0.914669 36.456 1.512C38.2853 2.072 39.76 2.65067 40.88 3.248C42.0373 3.808 42.952 4.088 43.624 4.088C44.3333 4.088 45.3973 3.77067 46.816 3.136C48.2347 2.464 49.6347 1.81067 51.016 1.176C52.3973 0.504 53.424 0.167999 54.096 0.167999C54.32 0.167999 54.544 0.261333 54.768 0.448C55.0293 0.634666 55.1973 0.914665 55.272 1.288L61.544 27.664C61.6187 28 61.6187 28.2427 61.544 28.392C61.4693 28.5413 61.376 28.6533 61.264 28.728C61.1147 28.8027 60.9467 28.784 60.76 28.672C60.6107 28.56 60.48 28.4293 60.368 28.28C55.8507 21.112 51.912 15.6427 48.552 11.872C45.192 8.10133 42.1493 5.52533 39.424 4.144C36.6987 2.76267 34.048 2.072 31.472 2.072C28.448 2.072 25.9653 3.15467 24.024 5.32C22.12 7.48533 21.168 10.3413 21.168 13.888C21.168 16.576 21.616 18.9467 22.512 21C23.408 23.0533 24.9013 24.8827 26.992 26.488C29.12 28.0933 31.9947 29.512 35.616 30.744C42.112 32.984 47.264 35.392 51.072 37.968C54.88 40.544 57.5867 43.4 59.192 46.536C60.8347 49.672 61.656 53.2187 61.656 57.176C61.656 61.656 60.4613 65.7253 58.072 69.384C55.72 73.0053 52.304 75.8987 47.824 78.064C43.3813 80.192 38.024 81.256 31.752 81.256ZM66.108 32.144L62.02 31.024C61.7587 30.9493 61.5907 30.856 61.516 30.744C61.404 30.632 61.348 30.52 61.348 30.408C61.348 30.2587 61.404 30.1467 61.516 30.072C61.5907 29.96 61.7027 29.904 61.852 29.904H66.276C66.4253 29.904 66.556 29.8853 66.668 29.848C66.8173 29.7733 67.0227 29.6613 67.284 29.512L83.468 18.032C83.7667 17.7707 84.084 17.5653 84.42 17.416C84.7933 17.2667 85.1107 17.192 85.372 17.192C85.6707 17.192 85.9133 17.304 86.1 17.528C86.324 17.7147 86.436 18.032 86.436 18.48V63.784C86.436 67.1067 87.0147 69.5893 88.172 71.232C89.3667 72.8373 90.972 73.64 92.988 73.64C93.6973 73.64 94.3507 73.528 94.948 73.304C95.5827 73.0427 96.1613 72.6507 96.684 72.128C97.2067 71.6053 97.6733 70.896 98.084 70C98.4947 69.104 98.8307 68.0027 99.092 66.696C99.204 66.3973 99.372 66.2667 99.596 66.304C99.82 66.304 99.8947 66.4533 99.82 66.752C99.26 70 98.3453 72.7067 97.076 74.872C95.844 77 94.1267 78.6053 91.924 79.688C89.7587 80.7333 87.052 81.256 83.804 81.256C78.2787 81.256 74.06 79.9867 71.148 77.448C68.2733 74.9093 66.836 70.9707 66.836 65.632V33.208C66.836 32.8347 66.7987 32.5733 66.724 32.424C66.6493 32.2747 66.444 32.1813 66.108 32.144ZM80.556 31.472L81.172 29.904H99.484C99.708 29.904 99.876 29.9413 99.988 30.016C100.1 30.0533 100.156 30.1653 100.156 30.352C100.156 30.6507 99.988 30.912 99.652 31.136C99.316 31.36 98.868 31.472 98.308 31.472H80.556ZM135.515 78.68V70.56L135.459 70.168V37.016C135.459 36.68 135.384 36.4373 135.235 36.288C135.085 36.1387 134.843 36.064 134.507 36.064H132.323C132.061 36.064 131.875 36.008 131.763 35.896C131.688 35.784 131.651 35.6533 131.651 35.504C131.651 35.3173 131.707 35.1867 131.819 35.112C131.931 35.0373 132.08 34.9813 132.267 34.944L153.323 29.064C153.733 28.952 154.051 28.8773 154.275 28.84C154.499 28.7653 154.723 28.728 154.947 28.728C155.245 28.728 155.469 28.8213 155.619 29.008C155.768 29.1573 155.843 29.3627 155.843 29.624V76.384C155.843 76.9813 155.936 77.4667 156.123 77.84C156.347 78.2133 156.701 78.456 157.187 78.568L159.259 79.072C159.557 79.1093 159.744 79.184 159.819 79.296C159.931 79.408 159.987 79.52 159.987 79.632C159.987 79.7813 159.931 79.912 159.819 80.024C159.707 80.0987 159.557 80.136 159.371 80.136H137.027C136.541 80.136 136.168 80.0053 135.907 79.744C135.645 79.4827 135.515 79.128 135.515 78.68ZM103.203 67.816V37.016C103.203 36.68 103.128 36.4373 102.979 36.288C102.829 36.1387 102.568 36.064 102.195 36.064H100.067C99.8054 36.064 99.6187 36.008 99.5067 35.896C99.3947 35.784 99.3387 35.6533 99.3387 35.504C99.3387 35.3173 99.3947 35.1867 99.5067 35.112C99.6561 35.0373 99.8054 34.9813 99.9547 34.944L121.011 29.064C121.496 28.952 121.832 28.8773 122.019 28.84C122.205 28.7653 122.411 28.728 122.635 28.728C122.933 28.728 123.157 28.8213 123.307 29.008C123.456 29.1573 123.531 29.3627 123.531 29.624V65.688C123.531 67.9653 123.96 69.6453 124.819 70.728C125.715 71.7733 127.059 72.296 128.851 72.296C129.971 72.296 131.091 72.072 132.211 71.624C133.368 71.176 134.413 70.5413 135.347 69.72L137.475 67.872L138.315 68.768L136.075 70.728C131.856 74.3867 127.973 77.056 124.427 78.736C120.917 80.416 117.781 81.256 115.019 81.256C111.509 81.256 108.653 80.2107 106.451 78.12C104.285 75.992 103.203 72.5573 103.203 67.816ZM184.728 29.4V35.448L184.784 36.064V102.48C184.784 103.077 184.878 103.563 185.064 103.936C185.288 104.309 185.643 104.552 186.128 104.664L188.2 105.168C188.499 105.205 188.686 105.28 188.76 105.392C188.872 105.504 188.928 105.616 188.928 105.728C188.928 105.877 188.872 105.989 188.76 106.064C188.648 106.176 188.499 106.232 188.312 106.232H160.872C160.723 106.232 160.574 106.176 160.424 106.064C160.312 105.989 160.256 105.877 160.256 105.728C160.256 105.616 160.294 105.504 160.368 105.392C160.48 105.28 160.686 105.205 160.984 105.168L163.056 104.664C163.579 104.552 163.934 104.309 164.12 103.936C164.307 103.563 164.4 103.077 164.4 102.48V36.792C164.4 36.4933 164.326 36.2693 164.176 36.12C164.027 35.9333 163.784 35.84 163.448 35.84H161.264C161.003 35.84 160.816 35.784 160.704 35.672C160.63 35.56 160.592 35.4293 160.592 35.28C160.592 35.1307 160.648 35.0187 160.76 34.944C160.872 34.832 161.022 34.7573 161.208 34.72L182.208 28.84C182.694 28.728 183.03 28.6533 183.216 28.616C183.403 28.5413 183.608 28.504 183.832 28.504C184.131 28.504 184.355 28.5973 184.504 28.784C184.654 28.9333 184.728 29.1387 184.728 29.4ZM183.44 38.584L182.488 37.52C184.654 34.5707 186.968 32.368 189.432 30.912C191.934 29.456 194.846 28.728 198.168 28.728C202.499 28.728 206.251 29.6987 209.424 31.64C212.635 33.5813 215.099 36.3813 216.816 40.04C218.571 43.6613 219.448 48.0667 219.448 53.256C219.448 58.856 218.403 63.7653 216.312 67.984C214.259 72.2027 211.384 75.4693 207.688 77.784C204.03 80.0987 199.83 81.256 195.088 81.256C191.616 81.256 188.891 80.7333 186.912 79.688C184.971 78.6427 183.384 76.9627 182.152 74.648L183.72 73.92C184.318 75.488 185.12 76.664 186.128 77.448C187.136 78.1947 188.368 78.568 189.824 78.568C191.616 78.568 193.184 77.9333 194.528 76.664C195.872 75.3573 196.918 72.9867 197.664 69.552C198.411 66.1173 198.784 61.2453 198.784 54.936C198.784 49.3733 198.486 44.9867 197.888 41.776C197.291 38.5653 196.451 36.2693 195.368 34.888C194.286 33.5067 192.979 32.816 191.448 32.816C189.955 32.816 188.518 33.3013 187.136 34.272C185.792 35.2053 184.56 36.6427 183.44 38.584ZM271.325 52.248C271.325 52.6587 271.195 53.0133 270.933 53.312C270.672 53.5733 270.243 53.704 269.645 53.704H234.589V52.304H250.157C250.867 52.304 251.221 51.8747 251.221 51.016C251.221 43.5493 250.531 38.2107 249.149 35C247.805 31.752 246.405 30.128 244.949 30.128C243.941 30.128 243.008 30.6693 242.149 31.752C241.291 32.7973 240.581 34.6267 240.021 37.24C239.461 39.816 239.181 43.3813 239.181 47.936C239.181 55.664 240.731 61.2827 243.829 64.792C246.928 68.3013 251.053 70.056 256.205 70.056C260.349 70.056 263.709 69.048 266.285 67.032C268.861 64.9787 270.168 62.2347 270.205 58.8C270.243 58.6133 270.299 58.4827 270.373 58.408C270.485 58.3333 270.56 58.296 270.597 58.296C270.747 58.296 270.859 58.352 270.933 58.464C271.045 58.5387 271.101 58.688 271.101 58.912C271.101 63.168 270.019 66.976 267.853 70.336C265.725 73.696 262.813 76.3653 259.117 78.344C255.421 80.2853 251.221 81.256 246.517 81.256C241.44 81.256 236.923 80.1733 232.965 78.008C229.045 75.8427 225.965 72.8373 223.725 68.992C221.485 65.1467 220.365 60.7227 220.365 55.72C220.365 50.0827 221.467 45.2667 223.669 41.272C225.872 37.24 229.008 34.1413 233.077 31.976C237.147 29.8107 241.925 28.728 247.413 28.728C252.341 28.728 256.579 29.7547 260.125 31.808C263.709 33.8613 266.472 36.6613 268.413 40.208C270.355 43.7547 271.325 47.768 271.325 52.248ZM298.036 76.272C298.036 76.72 298.13 77.0933 298.316 77.392C298.54 77.6907 298.914 77.896 299.436 78.008L305.036 79.016C305.26 79.0533 305.447 79.1093 305.596 79.184C305.783 79.2587 305.876 79.408 305.876 79.632C305.876 79.968 305.652 80.136 305.204 80.136H273.116C273.004 80.136 272.892 80.0987 272.78 80.024C272.668 79.9493 272.612 79.856 272.612 79.744C272.612 79.5947 272.65 79.4827 272.724 79.408C272.799 79.3333 272.967 79.2773 273.228 79.24L277.092 78.232C277.503 78.12 277.802 77.952 277.988 77.728C278.175 77.4667 278.268 77.168 278.268 76.832V33.712C278.268 33.4507 278.194 33.2267 278.044 33.04C277.932 32.816 277.764 32.6853 277.54 32.648L272.108 30.968C271.922 30.8933 271.791 30.8187 271.716 30.744C271.642 30.6693 271.604 30.576 271.604 30.464C271.604 30.3147 271.66 30.2027 271.772 30.128C271.884 30.016 272.034 29.96 272.22 29.96H279.22L278.268 30.632V30.408C278.268 29.5493 277.988 28.672 277.428 27.776C276.906 26.88 276.308 25.9093 275.636 24.864C274.964 23.8187 274.367 22.624 273.844 21.28C273.322 19.936 273.06 18.368 273.06 16.576C273.06 11.2747 274.61 7.18667 277.708 4.312C280.844 1.43733 285.194 0 290.756 0C294.415 0 297.402 0.615999 299.716 1.848C302.068 3.04267 303.804 4.648 304.924 6.66401C306.044 8.64267 306.604 10.8453 306.604 13.272C306.604 16.3333 305.82 18.592 304.252 20.048C302.722 21.504 300.724 22.232 298.26 22.232C295.759 22.232 293.668 21.3733 291.988 19.656C290.346 17.9013 289.524 15.624 289.524 12.824V5.04C289.524 3.73333 289.319 2.81867 288.908 2.296C288.498 1.736 287.826 1.456 286.892 1.456C285.399 1.456 284.242 2.016 283.42 3.136C282.599 4.21867 282.188 5.86134 282.188 8.064C282.188 10.4533 282.711 12.6373 283.756 14.616C284.802 16.5573 286.108 18.3307 287.676 19.936C289.244 21.504 290.812 22.96 292.38 24.304C293.948 25.6107 295.255 26.8427 296.3 28C297.346 29.1573 297.868 30.2773 297.868 31.36V31.752L296.972 29.96H305.484C305.783 29.96 305.988 29.9973 306.1 30.072C306.25 30.1093 306.324 30.24 306.324 30.464C306.324 30.8 306.138 31.0613 305.764 31.248C305.391 31.4347 304.887 31.528 304.252 31.528H298.036V76.272ZM343.261 62.608L333.405 88.2L312.517 40.432C311.434 37.8187 310.333 35.672 309.213 33.992C308.13 32.312 306.973 31.3413 305.741 31.08C305.218 30.968 304.901 30.856 304.789 30.744C304.677 30.632 304.621 30.52 304.621 30.408C304.621 30.184 304.677 30.0533 304.789 30.016C304.938 29.9413 305.087 29.904 305.237 29.904H336.037C336.261 29.904 336.41 29.9413 336.485 30.016C336.597 30.0533 336.653 30.184 336.653 30.408C336.653 30.5573 336.597 30.6693 336.485 30.744C336.41 30.8187 336.242 30.8933 335.981 30.968L333.293 31.472C332.359 31.6213 331.781 32.144 331.557 33.04C331.37 33.936 331.631 35.2053 332.341 36.848L343.261 62.608ZM333.741 86.016L336.653 78.344L337.605 75.768L351.773 37.52C352.445 35.616 352.557 34.272 352.109 33.488C351.698 32.704 350.821 32.1253 349.477 31.752L346.789 30.968C346.527 30.8933 346.341 30.8187 346.229 30.744C346.117 30.632 346.061 30.52 346.061 30.408C346.061 30.184 346.117 30.0533 346.229 30.016C346.378 29.9413 346.527 29.904 346.677 29.904H360.397C360.621 29.904 360.789 29.9413 360.901 30.016C361.013 30.0533 361.069 30.184 361.069 30.408C361.069 30.52 361.013 30.632 360.901 30.744C360.789 30.8187 360.602 30.8933 360.341 30.968C358.063 31.4533 356.421 32.1627 355.413 33.096C354.442 33.992 353.583 35.4667 352.837 37.52L334.469 87.08C332.677 91.896 331.202 95.816 330.045 98.84C328.925 101.864 327.581 104.067 326.013 105.448C324.482 106.829 322.149 107.52 319.013 107.52C315.279 107.52 312.255 106.363 309.941 104.048C307.663 101.733 306.525 98.9707 306.525 95.76C306.525 93.1093 307.215 91.056 308.597 89.6C309.978 88.1813 311.658 87.472 313.637 87.472C315.429 87.472 316.903 88.0133 318.061 89.096C319.255 90.1787 320.245 91.8027 321.029 93.968L322.093 96.88C322.578 98.1493 323.138 99.3627 323.773 100.52C324.407 101.715 325.229 102.312 326.237 102.312C326.946 102.312 327.637 101.64 328.309 100.296C328.981 98.952 329.746 97.048 330.605 94.584C331.463 92.12 332.509 89.264 333.741 86.016Z" fill="url(#src-light-word-grad)" />
+    </g>
+  </g>
+  <g id="layer-wordmark-dark" inkscape:groupmode="layer" inkscape:label="Wordmark Dark" transform="translate(120, 820)">
+    <g id="wm-dark-mark" transform="translate(24, 16) scale(0.485)">
+  <g id="ambient-glow">
+    <ellipse cx="256" cy="276" rx="194" ry="184" fill="url(#src-dark-aura-grad)" />
+  </g>
+
+  <g id="arcane-arc-back">
+    <path d="M 92 240 C 90 184 220 144 398 164 C 350 156 218 168 110 232 C 102 237 96 244 92 240 Z" fill="url(#src-dark-arc-back)" />
+  </g>
+
+  <g id="crystal-inkwell-vessel">
+    <path d="M 192 226 L 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-dark-glass-shell)" stroke="#A5B4FC" stroke-opacity="0.78" stroke-width="3.4" stroke-linejoin="round" />
+    <path d="M 192 226 L 216 226 L 184 278 L 172 348 L 194 436 L 204 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#src-dark-left-prism)" />
+    <path d="M 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 310 456 L 322 436 L 348 348 L 332 278 L 298 226 Z"
+          fill="url(#src-dark-right-prism)" />
+    <path d="M 152 436 L 360 436 L 340 456 L 172 456 Z" fill="url(#src-dark-pedestal-bevel)" />
+    <path d="M 156 436 L 356 436" stroke="#C7D2FE" stroke-opacity="0.72" stroke-width="2.6" />
+    <path d="M 134 278 L 192 229" stroke="#E0E7FF" stroke-opacity="0.52" stroke-width="2" stroke-linecap="round" />
+    <path d="M 378 278 L 322 229" stroke="#A5B4FC" stroke-opacity="0.44" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <g id="molten-spell-core" clip-path="url(#src-dark-chamber-clip)">
+    <rect x="130" y="240" width="252" height="185" fill="#120B2B" opacity="0.62" />
+    <path d="M 132 294 Q 194 274 256 290 T 380 286 L 380 426 L 132 426 Z" fill="url(#src-dark-spell-liquid)" />
+    <ellipse cx="242" cy="346" rx="108" ry="86" fill="url(#src-dark-inner-glow)" />
+    <ellipse cx="256" cy="290" rx="108" ry="13" fill="url(#src-dark-meniscus-grad)" opacity="0.95" />
+    <path d="M 152 336 Q 214 318 264 342 T 364 334 L 352 422 L 160 422 Z" fill="url(#src-dark-liquid-depth)" />
+    <path d="M 178 416 Q 256 406 334 416" stroke="url(#src-dark-caustic-bounce)" stroke-width="5" stroke-linecap="round" />
+    <circle cx="216" cy="364" r="11" fill="url(#src-dark-bubble-grad)" opacity="0.94" />
+    <circle cx="212.5" cy="360.5" r="3.4" fill="#FFFBEB" opacity="0.96" />
+    <circle cx="290" cy="338" r="7.5" fill="url(#src-dark-bubble-grad)" opacity="0.90" />
+    <circle cx="287.5" cy="335.5" r="2.3" fill="#FFFBEB" opacity="0.94" />
+    <circle cx="246" cy="396" r="5" fill="#FDE68A" opacity="0.78" />
+  </g>
+
+  <g id="glass-specular-highlights">
+    <path d="M 148 286 L 178 264 L 160 352 L 136 350 Z" fill="#FFFFFF" opacity="0.28" />
+    <path d="M 184 260 L 196 252 L 182 320 L 172 320 Z" fill="#E0E7FF" opacity="0.22" />
+    <path d="M 332 262 L 352 280 L 368 344 L 356 344 Z" fill="#C7D2FE" opacity="0.14" />
+  </g>
+
+  <g id="collar-cast-shadow">
+    <path d="M 186 234 L 326 234 L 336 244 L 176 244 Z" fill="#060412" opacity="0.54" />
+  </g>
+
+  <g id="brass-collar-ring">
+    <path d="M 182 204 Q 256 195 330 204 L 334 220 Q 256 229 178 220 Z"
+          fill="url(#src-dark-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 180 220 Q 256 229 332 220 L 322 237 Q 256 244 190 237 Z"
+          fill="url(#src-dark-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 192 207 Q 256 200 320 207" stroke="#FFFBEB" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <g id="sculpted-gold-nib">
+    <path d="M 256 38 C 242 86 206 122 182 152 C 194 172 202 188 206 205 L 256 205 Z"
+          fill="url(#src-dark-nib-lit)" stroke="#92400E" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 256 38 C 270 86 306 122 330 152 C 318 172 310 188 306 205 L 256 205 Z"
+          fill="url(#src-dark-nib-shade)" stroke="#92400E" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M 254.5 46 L 254.5 203" stroke="#FFFBEB" stroke-width="2" opacity="0.72" />
+    <path d="M 256 44 L 256 204" stroke="#78350F" stroke-width="1.8" opacity="0.58" />
+    <path d="M 256 54 L 256 124" stroke="#1E1B4B" stroke-width="3.8" stroke-linecap="round" />
+    <path d="M 256 116 L 270 133 L 256 150 L 242 133 Z"
+          fill="url(#src-dark-spell-liquid)" stroke="#1E1B4B" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="253" cy="129.5" r="2.8" fill="#FFFBEB" opacity="0.94" />
+  </g>
+
+  <g id="arcane-arc-front">
+    <path d="M 92 238 C 90 274 156 298 256 278 C 336 262 400 218 424 172 C 386 220 322 256 244 268 C 154 282 108 258 106 232 C 102 225 94 227 92 238 Z"
+          fill="url(#src-dark-arc-front)" />
+    <path d="M 122 256 C 174 280 288 274 396 200"
+          stroke="#FFFBEB" stroke-opacity="0.70" stroke-width="2.1" stroke-linecap="round" />
+  </g>
+
+  <g id="spell-burst-sparks">
+    <path d="M 392 64 Q 396.62 101.38 434 106 Q 396.62 110.62 392 148 Q 387.38 110.62 350 106 Q 387.38 101.38 392 64 Z" fill="url(#src-dark-spark-gold)" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1.2" />
+    <circle cx="392" cy="106" r="7.5" fill="#FFFBEB" />
+    <path d="M 120 118 Q 123.15 142.85 148 146 Q 123.15 149.15 120 174 Q 116.85 149.15 92 146 Q 116.85 142.85 120 118 Z" fill="url(#src-dark-spark-crimson)" />
+    <circle cx="120" cy="146" r="4.5" fill="#FFF1F2" />
+    <path d="M 402 286 Q 404.1 301.9 420 304 Q 404.1 306.1 402 322 Q 399.9 306.1 384 304 Q 399.9 301.9 402 286 Z" fill="url(#src-dark-spark-gold)" stroke="#F59E0B" stroke-opacity="0.42" stroke-width="1.2" opacity="0.96" />
+  </g>
+    </g>
+    <g id="wm-dark-text" transform="translate(296, 62) scale(1.62)">
+      <path d="M31.752 81.256C28.6533 81.256 26.0773 80.7893 24.024 79.856C22.008 78.9227 20.4213 77.9893 19.264 77.056C18.1067 76.0853 17.304 75.6 16.856 75.6C16.4453 75.6 15.8293 75.9173 15.008 76.552C14.1867 77.1493 13.272 77.8587 12.264 78.68C11.2933 79.464 10.36 80.1547 9.464 80.752C8.60533 81.3867 7.93333 81.704 7.448 81.704C7.14933 81.704 6.81333 81.5733 6.44 81.312C6.104 81.0507 5.89867 80.7147 5.824 80.304L2.128 52.696C2.09067 52.36 2.09067 52.1173 2.128 51.968C2.16533 51.7813 2.25867 51.6693 2.408 51.632C2.55733 51.5573 2.70667 51.576 2.856 51.688C3.04267 51.7627 3.192 51.912 3.304 52.136C7.41067 59.752 11.032 65.5573 14.168 69.552C17.3413 73.5093 20.1787 76.216 22.68 77.672C25.1813 79.0907 27.5333 79.8 29.736 79.8C33.2453 79.8 36.0453 78.904 38.136 77.112C40.264 75.2827 41.328 72.4267 41.328 68.544C41.328 65.9307 40.8427 63.6347 39.872 61.656C38.9013 59.64 37.2773 57.848 35 56.28C32.7227 54.712 29.624 53.2933 25.704 52.024C19.4693 49.9333 14.4667 47.5627 10.696 44.912C6.92533 42.2613 4.2 39.2747 2.52 35.952C0.84 32.6293 0 28.8773 0 24.696C0 19.9547 1.232 15.7733 3.696 12.152C6.19733 8.53067 9.688 5.712 14.168 3.696C18.648 1.64267 23.8747 0.616001 29.848 0.616001C32.4613 0.616001 34.664 0.914669 36.456 1.512C38.2853 2.072 39.76 2.65067 40.88 3.248C42.0373 3.808 42.952 4.088 43.624 4.088C44.3333 4.088 45.3973 3.77067 46.816 3.136C48.2347 2.464 49.6347 1.81067 51.016 1.176C52.3973 0.504 53.424 0.167999 54.096 0.167999C54.32 0.167999 54.544 0.261333 54.768 0.448C55.0293 0.634666 55.1973 0.914665 55.272 1.288L61.544 27.664C61.6187 28 61.6187 28.2427 61.544 28.392C61.4693 28.5413 61.376 28.6533 61.264 28.728C61.1147 28.8027 60.9467 28.784 60.76 28.672C60.6107 28.56 60.48 28.4293 60.368 28.28C55.8507 21.112 51.912 15.6427 48.552 11.872C45.192 8.10133 42.1493 5.52533 39.424 4.144C36.6987 2.76267 34.048 2.072 31.472 2.072C28.448 2.072 25.9653 3.15467 24.024 5.32C22.12 7.48533 21.168 10.3413 21.168 13.888C21.168 16.576 21.616 18.9467 22.512 21C23.408 23.0533 24.9013 24.8827 26.992 26.488C29.12 28.0933 31.9947 29.512 35.616 30.744C42.112 32.984 47.264 35.392 51.072 37.968C54.88 40.544 57.5867 43.4 59.192 46.536C60.8347 49.672 61.656 53.2187 61.656 57.176C61.656 61.656 60.4613 65.7253 58.072 69.384C55.72 73.0053 52.304 75.8987 47.824 78.064C43.3813 80.192 38.024 81.256 31.752 81.256ZM66.108 32.144L62.02 31.024C61.7587 30.9493 61.5907 30.856 61.516 30.744C61.404 30.632 61.348 30.52 61.348 30.408C61.348 30.2587 61.404 30.1467 61.516 30.072C61.5907 29.96 61.7027 29.904 61.852 29.904H66.276C66.4253 29.904 66.556 29.8853 66.668 29.848C66.8173 29.7733 67.0227 29.6613 67.284 29.512L83.468 18.032C83.7667 17.7707 84.084 17.5653 84.42 17.416C84.7933 17.2667 85.1107 17.192 85.372 17.192C85.6707 17.192 85.9133 17.304 86.1 17.528C86.324 17.7147 86.436 18.032 86.436 18.48V63.784C86.436 67.1067 87.0147 69.5893 88.172 71.232C89.3667 72.8373 90.972 73.64 92.988 73.64C93.6973 73.64 94.3507 73.528 94.948 73.304C95.5827 73.0427 96.1613 72.6507 96.684 72.128C97.2067 71.6053 97.6733 70.896 98.084 70C98.4947 69.104 98.8307 68.0027 99.092 66.696C99.204 66.3973 99.372 66.2667 99.596 66.304C99.82 66.304 99.8947 66.4533 99.82 66.752C99.26 70 98.3453 72.7067 97.076 74.872C95.844 77 94.1267 78.6053 91.924 79.688C89.7587 80.7333 87.052 81.256 83.804 81.256C78.2787 81.256 74.06 79.9867 71.148 77.448C68.2733 74.9093 66.836 70.9707 66.836 65.632V33.208C66.836 32.8347 66.7987 32.5733 66.724 32.424C66.6493 32.2747 66.444 32.1813 66.108 32.144ZM80.556 31.472L81.172 29.904H99.484C99.708 29.904 99.876 29.9413 99.988 30.016C100.1 30.0533 100.156 30.1653 100.156 30.352C100.156 30.6507 99.988 30.912 99.652 31.136C99.316 31.36 98.868 31.472 98.308 31.472H80.556ZM135.515 78.68V70.56L135.459 70.168V37.016C135.459 36.68 135.384 36.4373 135.235 36.288C135.085 36.1387 134.843 36.064 134.507 36.064H132.323C132.061 36.064 131.875 36.008 131.763 35.896C131.688 35.784 131.651 35.6533 131.651 35.504C131.651 35.3173 131.707 35.1867 131.819 35.112C131.931 35.0373 132.08 34.9813 132.267 34.944L153.323 29.064C153.733 28.952 154.051 28.8773 154.275 28.84C154.499 28.7653 154.723 28.728 154.947 28.728C155.245 28.728 155.469 28.8213 155.619 29.008C155.768 29.1573 155.843 29.3627 155.843 29.624V76.384C155.843 76.9813 155.936 77.4667 156.123 77.84C156.347 78.2133 156.701 78.456 157.187 78.568L159.259 79.072C159.557 79.1093 159.744 79.184 159.819 79.296C159.931 79.408 159.987 79.52 159.987 79.632C159.987 79.7813 159.931 79.912 159.819 80.024C159.707 80.0987 159.557 80.136 159.371 80.136H137.027C136.541 80.136 136.168 80.0053 135.907 79.744C135.645 79.4827 135.515 79.128 135.515 78.68ZM103.203 67.816V37.016C103.203 36.68 103.128 36.4373 102.979 36.288C102.829 36.1387 102.568 36.064 102.195 36.064H100.067C99.8054 36.064 99.6187 36.008 99.5067 35.896C99.3947 35.784 99.3387 35.6533 99.3387 35.504C99.3387 35.3173 99.3947 35.1867 99.5067 35.112C99.6561 35.0373 99.8054 34.9813 99.9547 34.944L121.011 29.064C121.496 28.952 121.832 28.8773 122.019 28.84C122.205 28.7653 122.411 28.728 122.635 28.728C122.933 28.728 123.157 28.8213 123.307 29.008C123.456 29.1573 123.531 29.3627 123.531 29.624V65.688C123.531 67.9653 123.96 69.6453 124.819 70.728C125.715 71.7733 127.059 72.296 128.851 72.296C129.971 72.296 131.091 72.072 132.211 71.624C133.368 71.176 134.413 70.5413 135.347 69.72L137.475 67.872L138.315 68.768L136.075 70.728C131.856 74.3867 127.973 77.056 124.427 78.736C120.917 80.416 117.781 81.256 115.019 81.256C111.509 81.256 108.653 80.2107 106.451 78.12C104.285 75.992 103.203 72.5573 103.203 67.816ZM184.728 29.4V35.448L184.784 36.064V102.48C184.784 103.077 184.878 103.563 185.064 103.936C185.288 104.309 185.643 104.552 186.128 104.664L188.2 105.168C188.499 105.205 188.686 105.28 188.76 105.392C188.872 105.504 188.928 105.616 188.928 105.728C188.928 105.877 188.872 105.989 188.76 106.064C188.648 106.176 188.499 106.232 188.312 106.232H160.872C160.723 106.232 160.574 106.176 160.424 106.064C160.312 105.989 160.256 105.877 160.256 105.728C160.256 105.616 160.294 105.504 160.368 105.392C160.48 105.28 160.686 105.205 160.984 105.168L163.056 104.664C163.579 104.552 163.934 104.309 164.12 103.936C164.307 103.563 164.4 103.077 164.4 102.48V36.792C164.4 36.4933 164.326 36.2693 164.176 36.12C164.027 35.9333 163.784 35.84 163.448 35.84H161.264C161.003 35.84 160.816 35.784 160.704 35.672C160.63 35.56 160.592 35.4293 160.592 35.28C160.592 35.1307 160.648 35.0187 160.76 34.944C160.872 34.832 161.022 34.7573 161.208 34.72L182.208 28.84C182.694 28.728 183.03 28.6533 183.216 28.616C183.403 28.5413 183.608 28.504 183.832 28.504C184.131 28.504 184.355 28.5973 184.504 28.784C184.654 28.9333 184.728 29.1387 184.728 29.4ZM183.44 38.584L182.488 37.52C184.654 34.5707 186.968 32.368 189.432 30.912C191.934 29.456 194.846 28.728 198.168 28.728C202.499 28.728 206.251 29.6987 209.424 31.64C212.635 33.5813 215.099 36.3813 216.816 40.04C218.571 43.6613 219.448 48.0667 219.448 53.256C219.448 58.856 218.403 63.7653 216.312 67.984C214.259 72.2027 211.384 75.4693 207.688 77.784C204.03 80.0987 199.83 81.256 195.088 81.256C191.616 81.256 188.891 80.7333 186.912 79.688C184.971 78.6427 183.384 76.9627 182.152 74.648L183.72 73.92C184.318 75.488 185.12 76.664 186.128 77.448C187.136 78.1947 188.368 78.568 189.824 78.568C191.616 78.568 193.184 77.9333 194.528 76.664C195.872 75.3573 196.918 72.9867 197.664 69.552C198.411 66.1173 198.784 61.2453 198.784 54.936C198.784 49.3733 198.486 44.9867 197.888 41.776C197.291 38.5653 196.451 36.2693 195.368 34.888C194.286 33.5067 192.979 32.816 191.448 32.816C189.955 32.816 188.518 33.3013 187.136 34.272C185.792 35.2053 184.56 36.6427 183.44 38.584ZM271.325 52.248C271.325 52.6587 271.195 53.0133 270.933 53.312C270.672 53.5733 270.243 53.704 269.645 53.704H234.589V52.304H250.157C250.867 52.304 251.221 51.8747 251.221 51.016C251.221 43.5493 250.531 38.2107 249.149 35C247.805 31.752 246.405 30.128 244.949 30.128C243.941 30.128 243.008 30.6693 242.149 31.752C241.291 32.7973 240.581 34.6267 240.021 37.24C239.461 39.816 239.181 43.3813 239.181 47.936C239.181 55.664 240.731 61.2827 243.829 64.792C246.928 68.3013 251.053 70.056 256.205 70.056C260.349 70.056 263.709 69.048 266.285 67.032C268.861 64.9787 270.168 62.2347 270.205 58.8C270.243 58.6133 270.299 58.4827 270.373 58.408C270.485 58.3333 270.56 58.296 270.597 58.296C270.747 58.296 270.859 58.352 270.933 58.464C271.045 58.5387 271.101 58.688 271.101 58.912C271.101 63.168 270.019 66.976 267.853 70.336C265.725 73.696 262.813 76.3653 259.117 78.344C255.421 80.2853 251.221 81.256 246.517 81.256C241.44 81.256 236.923 80.1733 232.965 78.008C229.045 75.8427 225.965 72.8373 223.725 68.992C221.485 65.1467 220.365 60.7227 220.365 55.72C220.365 50.0827 221.467 45.2667 223.669 41.272C225.872 37.24 229.008 34.1413 233.077 31.976C237.147 29.8107 241.925 28.728 247.413 28.728C252.341 28.728 256.579 29.7547 260.125 31.808C263.709 33.8613 266.472 36.6613 268.413 40.208C270.355 43.7547 271.325 47.768 271.325 52.248ZM298.036 76.272C298.036 76.72 298.13 77.0933 298.316 77.392C298.54 77.6907 298.914 77.896 299.436 78.008L305.036 79.016C305.26 79.0533 305.447 79.1093 305.596 79.184C305.783 79.2587 305.876 79.408 305.876 79.632C305.876 79.968 305.652 80.136 305.204 80.136H273.116C273.004 80.136 272.892 80.0987 272.78 80.024C272.668 79.9493 272.612 79.856 272.612 79.744C272.612 79.5947 272.65 79.4827 272.724 79.408C272.799 79.3333 272.967 79.2773 273.228 79.24L277.092 78.232C277.503 78.12 277.802 77.952 277.988 77.728C278.175 77.4667 278.268 77.168 278.268 76.832V33.712C278.268 33.4507 278.194 33.2267 278.044 33.04C277.932 32.816 277.764 32.6853 277.54 32.648L272.108 30.968C271.922 30.8933 271.791 30.8187 271.716 30.744C271.642 30.6693 271.604 30.576 271.604 30.464C271.604 30.3147 271.66 30.2027 271.772 30.128C271.884 30.016 272.034 29.96 272.22 29.96H279.22L278.268 30.632V30.408C278.268 29.5493 277.988 28.672 277.428 27.776C276.906 26.88 276.308 25.9093 275.636 24.864C274.964 23.8187 274.367 22.624 273.844 21.28C273.322 19.936 273.06 18.368 273.06 16.576C273.06 11.2747 274.61 7.18667 277.708 4.312C280.844 1.43733 285.194 0 290.756 0C294.415 0 297.402 0.615999 299.716 1.848C302.068 3.04267 303.804 4.648 304.924 6.66401C306.044 8.64267 306.604 10.8453 306.604 13.272C306.604 16.3333 305.82 18.592 304.252 20.048C302.722 21.504 300.724 22.232 298.26 22.232C295.759 22.232 293.668 21.3733 291.988 19.656C290.346 17.9013 289.524 15.624 289.524 12.824V5.04C289.524 3.73333 289.319 2.81867 288.908 2.296C288.498 1.736 287.826 1.456 286.892 1.456C285.399 1.456 284.242 2.016 283.42 3.136C282.599 4.21867 282.188 5.86134 282.188 8.064C282.188 10.4533 282.711 12.6373 283.756 14.616C284.802 16.5573 286.108 18.3307 287.676 19.936C289.244 21.504 290.812 22.96 292.38 24.304C293.948 25.6107 295.255 26.8427 296.3 28C297.346 29.1573 297.868 30.2773 297.868 31.36V31.752L296.972 29.96H305.484C305.783 29.96 305.988 29.9973 306.1 30.072C306.25 30.1093 306.324 30.24 306.324 30.464C306.324 30.8 306.138 31.0613 305.764 31.248C305.391 31.4347 304.887 31.528 304.252 31.528H298.036V76.272ZM343.261 62.608L333.405 88.2L312.517 40.432C311.434 37.8187 310.333 35.672 309.213 33.992C308.13 32.312 306.973 31.3413 305.741 31.08C305.218 30.968 304.901 30.856 304.789 30.744C304.677 30.632 304.621 30.52 304.621 30.408C304.621 30.184 304.677 30.0533 304.789 30.016C304.938 29.9413 305.087 29.904 305.237 29.904H336.037C336.261 29.904 336.41 29.9413 336.485 30.016C336.597 30.0533 336.653 30.184 336.653 30.408C336.653 30.5573 336.597 30.6693 336.485 30.744C336.41 30.8187 336.242 30.8933 335.981 30.968L333.293 31.472C332.359 31.6213 331.781 32.144 331.557 33.04C331.37 33.936 331.631 35.2053 332.341 36.848L343.261 62.608ZM333.741 86.016L336.653 78.344L337.605 75.768L351.773 37.52C352.445 35.616 352.557 34.272 352.109 33.488C351.698 32.704 350.821 32.1253 349.477 31.752L346.789 30.968C346.527 30.8933 346.341 30.8187 346.229 30.744C346.117 30.632 346.061 30.52 346.061 30.408C346.061 30.184 346.117 30.0533 346.229 30.016C346.378 29.9413 346.527 29.904 346.677 29.904H360.397C360.621 29.904 360.789 29.9413 360.901 30.016C361.013 30.0533 361.069 30.184 361.069 30.408C361.069 30.52 361.013 30.632 360.901 30.744C360.789 30.8187 360.602 30.8933 360.341 30.968C358.063 31.4533 356.421 32.1627 355.413 33.096C354.442 33.992 353.583 35.4667 352.837 37.52L334.469 87.08C332.677 91.896 331.202 95.816 330.045 98.84C328.925 101.864 327.581 104.067 326.013 105.448C324.482 106.829 322.149 107.52 319.013 107.52C315.279 107.52 312.255 106.363 309.941 104.048C307.663 101.733 306.525 98.9707 306.525 95.76C306.525 93.1093 307.215 91.056 308.597 89.6C309.978 88.1813 311.658 87.472 313.637 87.472C315.429 87.472 316.903 88.0133 318.061 89.096C319.255 90.1787 320.245 91.8027 321.029 93.968L322.093 96.88C322.578 98.1493 323.138 99.3627 323.773 100.52C324.407 101.715 325.229 102.312 326.237 102.312C326.946 102.312 327.637 101.64 328.309 100.296C328.981 98.952 329.746 97.048 330.605 94.584C331.463 92.12 332.509 89.264 333.741 86.016Z" fill="url(#src-dark-word-grad)" />
+    </g>
+  </g>
+</svg>
