@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="fav-aura-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.22" />
+      <stop offset="32%" stop-color="#F59E0B" stop-opacity="0.11" />
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.035" />
+      <stop offset="82%" stop-color="#F59E0B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="fav-shadow-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.09" />
+      <stop offset="85%" stop-color="#1E1B4B" stop-opacity="0" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fav-glass-shell" x1="16%" y1="6%" x2="88%" y2="96%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#261F63" />
+      <stop offset="100%" stop-color="#141038" />
+    </linearGradient>
+    <linearGradient id="fav-left-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.10" />
+    </linearGradient>
+    <linearGradient id="fav-right-prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16113D" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.58" />
+    </linearGradient>
+    <linearGradient id="fav-pedestal-bevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#1E1954" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="fav-spell-liquid" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="22%" stop-color="#FB7185" />
+      <stop offset="62%" stop-color="#E11D48" />
+      <stop offset="100%" stop-color="#881337" />
+    </linearGradient>
+    <radialGradient id="fav-inner-glow" cx="44%" cy="34%" r="54%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.52" />
+      <stop offset="52%" stop-color="#FB7185" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fav-liquid-depth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#4C0519" stop-opacity="0.44" />
+    </linearGradient>
+    <linearGradient id="fav-meniscus-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="46%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="fav-caustic-bounce" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="fav-bubble-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </radialGradient>
+    <linearGradient id="fav-collar-gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F" />
+      <stop offset="22%" stop-color="#F59E0B" />
+      <stop offset="39%" stop-color="#FFFBEB" />
+      <stop offset="68%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="fav-nib-lit" x1="12%" y1="0%" x2="96%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="32%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="fav-nib-shade" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="54%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#92400E" />
+    </linearGradient>
+    <linearGradient id="fav-arc-back" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.94" />
+      <stop offset="58%" stop-color="#E11D48" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="fav-arc-front" x1="0%" y1="55%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#BE123C" />
+      <stop offset="38%" stop-color="#F43F5E" />
+      <stop offset="72%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FEF08A" />
+    </linearGradient>
+    <linearGradient id="fav-spark-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="46%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="fav-spark-crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" />
+      <stop offset="52%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <clipPath id="fav-chamber-clip">
+      <path d="M 206 244 L 306 244 L 362 284 L 376 348 L 344 420 L 168 420 L 136 348 L 150 284 Z" />
+    </clipPath>
+  </defs>
+  <g id="stupefy-favicon-mark" transform="translate(256, 256) scale(1.13) translate(-256, -248)">
+
+
+  <g id="arcane-arc-back">
+    <path d="M 92 240 C 90 184 220 144 398 164 C 350 156 218 168 110 232 C 102 237 96 244 92 240 Z" fill="url(#fav-arc-back)" />
+  </g>
+
+  <g id="crystal-inkwell-vessel">
+    <path d="M 192 226 L 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#fav-glass-shell)" stroke="#A5B4FC" stroke-opacity="0.96" stroke-width="7.2" stroke-linejoin="round" />
+    <path d="M 192 226 L 216 226 L 184 278 L 172 348 L 194 436 L 204 456 L 172 456 L 152 436 L 114 348 L 130 276 Z"
+          fill="url(#fav-left-prism)" />
+    <path d="M 320 226 L 382 276 L 398 348 L 360 436 L 340 456 L 310 456 L 322 436 L 348 348 L 332 278 L 298 226 Z"
+          fill="url(#fav-right-prism)" />
+    <path d="M 152 436 L 360 436 L 340 456 L 172 456 Z" fill="url(#fav-pedestal-bevel)" />
+    <path d="M 156 436 L 356 436" stroke="#C7D2FE" stroke-opacity="0.72" stroke-width="2.6" />
+    <path d="M 134 278 L 192 229" stroke="#E0E7FF" stroke-opacity="0.52" stroke-width="2" stroke-linecap="round" />
+    <path d="M 378 278 L 322 229" stroke="#A5B4FC" stroke-opacity="0.44" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <g id="molten-spell-core" clip-path="url(#fav-chamber-clip)">
+    <rect x="130" y="240" width="252" height="185" fill="#120B2B" opacity="0.62" />
+    <path d="M 132 294 Q 194 274 256 290 T 380 286 L 380 426 L 132 426 Z" fill="url(#fav-spell-liquid)" />
+    <ellipse cx="242" cy="346" rx="108" ry="86" fill="url(#fav-inner-glow)" />
+    <ellipse cx="256" cy="290" rx="108" ry="13" fill="url(#fav-meniscus-grad)" opacity="0.95" />
+
+  </g>
+
+  <g id="glass-specular-highlights">
+    <path d="M 148 286 L 178 264 L 160 352 L 136 350 Z" fill="#FFFFFF" opacity="0.28" />
+    <path d="M 184 260 L 196 252 L 182 320 L 172 320 Z" fill="#E0E7FF" opacity="0.22" />
+    <path d="M 332 262 L 352 280 L 368 344 L 356 344 Z" fill="#C7D2FE" opacity="0.14" />
+  </g>
+
+  <g id="collar-cast-shadow">
+    <path d="M 186 234 L 326 234 L 336 244 L 176 244 Z" fill="#060412" opacity="0.54" />
+  </g>
+
+  <g id="brass-collar-ring">
+    <path d="M 182 204 Q 256 195 330 204 L 334 220 Q 256 229 178 220 Z"
+          fill="url(#fav-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 180 220 Q 256 229 332 220 L 322 237 Q 256 244 190 237 Z"
+          fill="url(#fav-collar-gold)" stroke="#92400E" stroke-width="1.6" stroke-linejoin="round" />
+    <path d="M 192 207 Q 256 200 320 207" stroke="#FFFBEB" stroke-opacity="0.78" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <g id="sculpted-gold-nib">
+    <path d="M 256 38 C 242 86 206 122 182 152 C 194 172 202 188 206 205 L 256 205 Z"
+          fill="url(#fav-nib-lit)" stroke="#92400E" stroke-width="4.6" stroke-linejoin="round" />
+    <path d="M 256 38 C 270 86 306 122 330 152 C 318 172 310 188 306 205 L 256 205 Z"
+          fill="url(#fav-nib-shade)" stroke="#92400E" stroke-width="4.6" stroke-linejoin="round" />
+    <path d="M 254.5 46 L 254.5 203" stroke="#FFFBEB" stroke-width="2" opacity="0.72" />
+    <path d="M 256 44 L 256 204" stroke="#78350F" stroke-width="1.8" opacity="0.58" />
+    <path d="M 256 54 L 256 124" stroke="#1E1B4B" stroke-width="5.5" stroke-linecap="round" />
+    <path d="M 256 116 L 270 133 L 256 150 L 242 133 Z"
+          fill="url(#fav-spell-liquid)" stroke="#1E1B4B" stroke-width="2.8" stroke-linejoin="round" />
+    <circle cx="253" cy="129.5" r="2.8" fill="#FFFBEB" opacity="0.94" />
+  </g>
+
+  <g id="arcane-arc-front">
+    <path d="M 92 238 C 90 274 156 298 256 278 C 336 262 400 218 424 172 C 386 220 322 256 244 268 C 154 282 108 258 106 232 C 102 225 94 227 92 238 Z"
+          fill="url(#fav-arc-front)" />
+    <path d="M 122 256 C 174 280 288 274 396 200"
+          stroke="#FFFBEB" stroke-opacity="0.70" stroke-width="3.0" stroke-linecap="round" />
+  </g>
+
+  <g id="spell-burst-sparks">
+    <path d="M 384 60 Q 389.88 108.12 438 114 Q 389.88 119.88 384 168 Q 378.12 119.88 330 114 Q 378.12 108.12 384 60 Z" fill="url(#fav-spark-gold)" stroke="#78350F" stroke-width="2.2" />
+    <circle cx="384" cy="114" r="10.5" fill="#FFFBEB" />
+  </g>
+  </g>
+</svg>
