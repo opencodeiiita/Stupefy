@@ -27,17 +27,19 @@ Stupefy is a modular, Markdown-first static site generator built with TypeScript
 
 ## 2. Design Thought Process & Symbolism
 
-Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S ribbons, or generic code brackets (`</>`), the Stupefy mark—**The Editorial Aperture & Nib**—combines two precise geometric forms representing Stupefy's core workflow:
+Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S ribbons, or generic code brackets (`</>`), the Stupefy mark—**The Luminous Arch & Split-Facet Ink Nib**—unites three intentional geometric forms:
 
-1. **The Editorial Aperture (`270°` open ring):** Represents the modular compiler frame and focused reading canvas—a clean, structured vessel that holds your Markdown content without visual noise.
-2. **The Ink-Nib / Publish Cursor (Indigo faceted wedge):** Emerges forward from the aperture's opening, simultaneously evoking a classic **calligraphic ink nib** (*"Write in Markdown"*) and a **kinetic CLI/build arrow** (*"Publish beautifully"*).
+1. **The Editorial Arch (`270°` open ring):** Frames the mark like an architectural dome or compiler lens, representing Stupefy's modular Markdown-first structure.
+2. **The Downward Split-Facet Ink Nib:** Two beveled indigo blades separated by a crisp central **ink slit** point straight down through the arch's opening—evoking both a classic **fountain pen nib** (*"Write in Markdown"*) and a **Markdown `↓` publish plummet** (*"Publish beautifully"*).
+3. **Three Radiating Shine Dashes:** Three symmetric slant dashes (`±32°`) above the arch give the silhouette a subtle **lightbulb / spark-of-clarity** presence—capturing the essence of *"Stupefy"* (astonish with clarity) without resorting to cliché stars.
 
 ### Geometry & Proportions
 
 - **Artboard:** `64 × 64` units.
-- **Aperture Ring:** Outer radius `21`, inner radius `12` (`9`-unit stroke thickness), optically centered at `(29, 32)` to balance the rightward momentum of the nib.
-- **Ink-Nib Wedge:** Spans `x: 32..55`, `y: 21.5..42.5` with a crisp `5.5`-unit inner notch, separated from the ring by a clear negative-space channel.
-- **Small-Size Legibility:** At `16 × 16 px`, the `9`-unit ring stroke scales to `2.25 px` and the nib spans `5.75 × 5.25 px`, keeping both forms razor-sharp and unmistakable.
+- **Editorial Arch:** Outer radius `18.5`, inner radius `11` (`7.5`-unit stroke thickness), centered at `(32, 35)`.
+- **Split-Facet Ink Nib:** Spans `x: 21.8..42.2`, `y: 35.8..59` with a `2.4`-unit central ink slit (`x: 30.8..33.2`).
+- **Shine Dashes:** `4 × 7.5` rounded pill dashes (`rx=2`) at `0°` and `±32°` above the arch (`y: 5..12.5`).
+- **Small-Size Legibility:** At `16 × 16 px`, the `4`-unit shine dashes scale to `1 px` and the `7.5`-unit arch stroke scales to `1.9 px`, keeping every form distinct and balanced.
 
 ---
 
