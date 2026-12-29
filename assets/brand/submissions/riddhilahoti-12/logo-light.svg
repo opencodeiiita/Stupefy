@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stupefy logo mark (light background)">
   <title>Stupefy</title>
-  <!-- Three radiating shine dashes above the arch -->
-  <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#4F46E5" />
-  <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#4F46E5" />
-  <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#4F46E5" />
-  <!-- Precision 270-deg Editorial Aperture Arch -->
-  <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F172A" />
-  <!-- Left Ink-Nib Facet -->
-  <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#4F46E5" />
-  <!-- Right Ink-Nib Facet -->
-  <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#4F46E5" />
+  <!-- Three radiating shine dashes above the arch (Cyan) -->
+  <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#0891B2" />
+  <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#0891B2" />
+  <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#0891B2" />
+  <!-- Precision 270-deg Editorial Aperture Arch (Navy Blue) -->
+  <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F294A" />
+  <!-- Left Ink-Nib Facet (Cyan) -->
+  <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#0891B2" />
+  <!-- Right Ink-Nib Facet (Cyan) -->
+  <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#0891B2" />
 </svg>

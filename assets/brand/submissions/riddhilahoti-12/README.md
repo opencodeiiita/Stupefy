@@ -31,7 +31,7 @@ Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S 
 
 1. **The Editorial Arch (`270°` open ring):** Frames the mark like an architectural dome or compiler lens, representing Stupefy's modular Markdown-first structure.
 2. **The Downward Split-Facet Ink Nib:** Two beveled indigo blades separated by a crisp central **ink slit** point straight down through the arch's opening—evoking both a classic **fountain pen nib** (*"Write in Markdown"*) and a **Markdown `↓` publish plummet** (*"Publish beautifully"*).
-3. **Three Radiating Shine Dashes:** Three symmetric slant dashes (`±32°`) above the arch give the silhouette a subtle **lightbulb / spark-of-clarity** presence—capturing the essence of *"Stupefy"* (astonish with clarity) without resorting to cliché stars.
+3. **Three Radiating Shine Dashes:** Three symmetric slant dashes (`±32°`) in Cyan above the Navy Blue arch give the silhouette a subtle **lightbulb / spark-of-clarity** presence—capturing the essence of *"Stupefy"* (astonish with clarity) without resorting to cliché stars.
 
 ### Geometry & Proportions
 
@@ -45,29 +45,30 @@ Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S 
 
 ## 3. Color Palette
 
-The identity uses a restrained two-tone system—deep ink for structure and editorial indigo for the published accent—ensuring high WCAG contrast on both light and dark surfaces.
+The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, and Black** palette—balancing editorial authority with modern developer clarity.
 
-### Light Background Palette
+### Light Background Palette (Primary)
 
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
-| **Primary Ink** | Deep Slate | `#0F172A` | Logo spine, heading bar, wordmark text |
-| **Brand Accent** | Editorial Indigo | `#4F46E5` | Publish quadrant, primary interactive accents |
-| **Muted Text** | Slate 600 | `#475569` | Taglines, secondary captions |
-| **Surface** | Pure Paper | `#FFFFFF` | Primary light background |
-| **Subtle Surface** | Alabaster | `#F8FAFC` | Cards, secondary light containers |
+| **Primary Ink (Text)** | Ink Black | `#09090B` | Wordmark `"Stupefy"`, primary headings, body text |
+| **Structural Brand** | Deep Navy | `#0F294A` | Editorial arch, favicon border, card headers |
+| **Brand Accent** | Editorial Cyan | `#0891B2` | Split-facet ink nib, shine dashes, primary accents |
+| **Muted Text** | Slate 600 | `#475569` | Secondary captions and metadata |
+| **Surface** | Pure White | `#FFFFFF` | Primary light background, favicon tile, social preview |
+| **Subtle Surface** | Ice Tint | `#F8FAFC` | Cards and secondary light containers |
 | **Border** | Slate 200 | `#E2E8F0` | Dividers and hairlines |
 
 ### Dark Background Palette
 
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
-| **Primary Ink** | Crisp Ivory | `#F8FAFC` | Logo spine, heading bar, wordmark text |
-| **Brand Accent** | Luminous Indigo | `#818CF8` | Publish quadrant, primary interactive accents |
-| **Muted Text** | Slate 400 | `#94A3B8` | Taglines, secondary captions |
-| **Surface** | Deep Obsidian | `#0B0F19` | Primary dark background |
-| **Subtle Surface** | Charcoal | `#111827` | Cards, code blocks, social preview panels |
-| **Border** | Slate 800 | `#1E293B` | Dividers and card borders |
+| **Primary Ink** | Pure White | `#FFFFFF` | Editorial arch and `"Stupefy"` wordmark on dark surfaces |
+| **Brand Accent** | Bright Cyan | `#22D3EE` | Split-facet ink nib, shine dashes, dark-mode accents |
+| **Muted Text** | Slate 400 | `#94A3B8` | Secondary captions |
+| **Surface** | Midnight Navy | `#0A1628` | Primary dark background |
+| **Subtle Surface** | Deep Slate | `#0F294A` | Cards and dark containers |
+| **Border** | Navy Border | `#1E3A5F` | Dividers and card borders |
 
 ---
 
@@ -106,8 +107,8 @@ Maintain a minimum clear space equal to **`0.5×` the width of the left spine** 
 
 ### Favicon & Social Preview
 
-- **Favicon (`favicon.svg`, `favicon-32x32.png`, `favicon-180x180.png`):** Features a `#0F172A` rounded-square container (`rx="14"`) housing the dark-mode mark at `75%` scale so it remains high-contrast across both light and dark browser themes and Apple Touch icons.
-- **Social Preview (`social-preview.png`):** `1280 × 640 px` Open Graph / GitHub repository banner pairing the wordmark and tagline with a Markdown-to-HTML visual card.
+- **Favicon (`favicon.svg`, `favicon-32x32.png`, `favicon-180x180.png`):** Features a `#FFFFFF` white rounded-square container (`rx="14"`) with a crisp `#0F294A` Navy Blue border housing the light-mode mark at `75%` scale so it remains high-contrast across both light and dark browser themes.
+- **Social Preview (`social-preview.png`):** `1280 × 640 px` Open Graph / GitHub repository banner on a clean `#FFFFFF` white canvas with Navy Blue (`#0F294A`), Cyan (`#0891B2`), and Black (`#09090B`) typography and a Markdown-to-HTML visual card.
 
 ---
 

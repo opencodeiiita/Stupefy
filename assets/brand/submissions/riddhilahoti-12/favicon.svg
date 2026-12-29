@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stupefy favicon">
   <title>Stupefy</title>
-  <!-- High-contrast adaptive container for both light and dark browser tabs -->
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A" />
+  <!-- White adaptive container with Navy Blue border for crisp tab contrast -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#0F294A" stroke-width="2" />
   <g transform="translate(8, 8) scale(0.75)">
-    <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#818CF8" />
-    <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#818CF8" />
-    <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#818CF8" />
-    <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#F8FAFC" />
-    <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#818CF8" />
-    <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#818CF8" />
+    <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#0891B2" />
+    <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#0891B2" />
+    <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#0891B2" />
+    <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F294A" />
+    <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#0891B2" />
+    <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#0891B2" />
   </g>
 </svg>
