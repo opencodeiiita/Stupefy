@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 64" width="228" height="64" role="img" aria-label="Stupefy wordmark (dark background)">
   <title>Stupefy</title>
   <g id="logo-mark">
-    <rect x="8" y="8" width="14" height="48" rx="3" fill="#F8FAFC" />
-    <rect x="28" y="8" width="28" height="14" rx="3" fill="#F8FAFC" />
-    <path d="M 28 31 Q 28 28 31 28 L 54 28 A 2 2 0 0 1 56 30 A 26 26 0 0 1 30 56 A 2 2 0 0 1 28 54 Z" fill="#818CF8" />
+    <path d="M 43.8 17.2 A 21 21 0 1 0 43.8 46.8 L 37.5 40.5 A 12 12 0 1 1 37.5 23.5 Z" fill="#F8FAFC" />
+    <path d="M 32 21.5 L 55 32 L 32 42.5 L 37.5 32 Z" fill="#818CF8" />
   </g>
   <text
     id="wordmark-text"
-    x="74"
+    x="72"
     y="33"
     dominant-baseline="central"
     fill="#F8FAFC"

@@ -27,18 +27,17 @@ Stupefy is a modular, Markdown-first static site generator built with TypeScript
 
 ## 2. Design Thought Process & Symbolism
 
-Rather than relying on fantasy tropes (wands, lightning bolts, stars) or generic code brackets (`</>`), the Stupefy mark draws directly from **Swiss editorial grid systems** and **Markdown document structure**:
+Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S ribbons, or generic code brackets (`</>`), the Stupefy mark—**The Editorial Aperture & Nib**—combines two precise geometric forms representing Stupefy's core workflow:
 
-1. **The Left Spine (`14 × 48` vertical pillar):** Represents the manuscript column, document spine, and CLI/editor cursor—the structured foundation of every Markdown source file.
-2. **The Top-Right Heading Bar (`28 × 14` horizontal slab):** Represents a Markdown `#` heading and frontmatter block, establishing clear typographic hierarchy.
-3. **The Bottom-Right Publish Quadrant (`28 × 28` quarter-arch):** Sweeps from a crisp `90°` grid corner into a smooth `26px` circular arc, symbolizing the transformation from raw text into a finished, published web page.
+1. **The Editorial Aperture (`270°` open ring):** Represents the modular compiler frame and focused reading canvas—a clean, structured vessel that holds your Markdown content without visual noise.
+2. **The Ink-Nib / Publish Cursor (Indigo faceted wedge):** Emerges forward from the aperture's opening, simultaneously evoking a classic **calligraphic ink nib** (*"Write in Markdown"*) and a **kinetic CLI/build arrow** (*"Publish beautifully"*).
 
 ### Geometry & Proportions
 
-- **Artboard:** `64 × 64` units (`48 × 48` active mark centered with an `8`-unit outer margin).
-- **Grid System:** Built on `4`-unit increments with a `6`-unit negative-space gutter separating all three modules.
-- **Corner Radii:** `3`-unit fillets on rectangular edges and `2`-unit fillets on the quadrant endpoints, balancing architectural rigor with warmth.
-- **Small-Size Legibility:** At `16 × 16 px`, the `14`-unit spine scales to `3.5 px` and the `6`-unit gutter scales to `1.5 px`, keeping every form distinct without blurring or collapsing.
+- **Artboard:** `64 × 64` units.
+- **Aperture Ring:** Outer radius `21`, inner radius `12` (`9`-unit stroke thickness), optically centered at `(29, 32)` to balance the rightward momentum of the nib.
+- **Ink-Nib Wedge:** Spans `x: 32..55`, `y: 21.5..42.5` with a crisp `5.5`-unit inner notch, separated from the ring by a clear negative-space channel.
+- **Small-Size Legibility:** At `16 × 16 px`, the `9`-unit ring stroke scales to `2.25 px` and the nib spans `5.75 × 5.25 px`, keeping both forms razor-sharp and unmistakable.
 
 ---
 
