@@ -52,8 +52,8 @@ The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, Warm Amber, a
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
 | **Primary Ink (Writing)** | Ink Black | `#09090B` | Primary body copy, headings, tagline base |
-| **Structural Brand** | Deep Navy | `#0F294A` | Editorial arch, favicon border, card headers |
-| **Brand Accent (Wordmark & Nib)** | Editorial Cyan | `#0891B2` | `"Stupefy"` wordmark, split-facet ink nib, accents |
+| **Structural Brand (Wordmark & Arch)** | Deep Navy | `#0F294A` | `"Stupefy"` wordmark, editorial arch, favicon border |
+| **Brand Accent (Ink Nib)** | Editorial Cyan | `#0891B2` | Split-facet ink nib, primary accents |
 | **Illumination Accent** | Warm Amber | `#D97706` | Three radiating shine dashes, highlight accents |
 | **Muted Text** | Slate 600 | `#475569` | Secondary captions and metadata |
 | **Surface** | Pure White | `#FFFFFF` | Primary light background, favicon tile, social preview |
@@ -64,8 +64,8 @@ The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, Warm Amber, a
 
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
-| **Primary Ink** | Pure White | `#FFFFFF` | Editorial arch and dark-mode headings |
-| **Brand Accent (Wordmark & Nib)** | Bright Cyan | `#22D3EE` | `"Stupefy"` wordmark, split-facet ink nib, accents |
+| **Primary Ink** | Pure White | `#FFFFFF` | Editorial arch, `"Stupefy"` wordmark, dark-mode headings |
+| **Brand Accent (Ink Nib)** | Bright Cyan | `#22D3EE` | Split-facet ink nib, dark-mode accents |
 | **Illumination Accent** | Bright Amber | `#FBBF24` | Three radiating shine dashes on dark surfaces |
 | **Muted Text** | Slate 400 | `#94A3B8` | Secondary captions |
 | **Surface** | Midnight Navy | `#0A1628` | Primary dark background |
