@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Stupefy Brand Identity Editable Master Source">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="Stupefy Brand Identity Editable Master Source">
   <title>Stupefy — Visual Identity Master Source</title>
 
   <!-- =================================================================== -->
@@ -8,7 +8,7 @@
   <!-- =================================================================== -->
 
   <!-- LAYER 1: Artboard Backgrounds -->
-  <g id="layer-artboards">
+  <g id="layer-artboards" inkscape:groupmode="layer" inkscape:label="Artboards">
     <!-- Light Canvas -->
     <rect id="artboard-light" x="0" y="0" width="960" height="320" fill="#FFFFFF" />
     <!-- Dark Canvas -->
@@ -18,7 +18,7 @@
   </g>
 
   <!-- LAYER 2: Construction Grid & Clear-Space Guides (Light Mark) -->
-  <g id="layer-construction-guides" transform="translate(64, 96)">
+  <g id="layer-construction-guides" inkscape:groupmode="layer" inkscape:label="Construction Guides" transform="translate(64, 96)">
     <!-- Clear-space boundary (0.5x mark width = 24px around 48px core) -->
     <rect x="-16" y="-16" width="160" height="160" fill="none" stroke="#94A3B8" stroke-width="1" stroke-dasharray="4 4" />
     <!-- 64x64 artboard scaled 2x (128x128) -->
@@ -31,7 +31,7 @@
   </g>
 
   <!-- LAYER 3: Standalone Logo Marks (2x scale = 128x128) -->
-  <g id="layer-marks">
+  <g id="layer-marks" inkscape:groupmode="layer" inkscape:label="Logo Marks">
     <!-- Light-Mode Standalone Mark -->
     <g id="mark-light" transform="translate(64, 96) scale(2)">
       <rect id="spine-light" x="8" y="8" width="14" height="48" rx="3" fill="#0F172A" />
@@ -48,7 +48,7 @@
   </g>
 
   <!-- LAYER 4: Wordmark Lockups (1.5x scale) -->
-  <g id="layer-wordmarks">
+  <g id="layer-wordmarks" inkscape:groupmode="layer" inkscape:label="Wordmarks">
     <!-- Light-Mode Wordmark -->
     <g id="wordmark-light" transform="translate(272, 112) scale(1.5)">
       <rect x="8" y="8" width="14" height="48" rx="3" fill="#0F172A" />
@@ -85,7 +85,7 @@
   </g>
 
   <!-- LAYER 5: Favicon & Color Palette Swatches -->
-  <g id="layer-specimens">
+  <g id="layer-specimens" inkscape:groupmode="layer" inkscape:label="Favicon &amp; Palette Swatches">
     <!-- Favicon 64x64 -->
     <g id="specimen-favicon" transform="translate(740, 96)">
       <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F172A" />

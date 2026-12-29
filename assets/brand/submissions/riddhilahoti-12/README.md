@@ -11,6 +11,18 @@
 
 Stupefy is a modular, Markdown-first static site generator built with TypeScript and Node.js. This visual identity is crafted around **editorial precision, modular architecture, and typographic clarity**—reflecting how Stupefy transforms plain Markdown into structured, polished static websites.
 
+### Visual Previews
+
+| Light Mark | Dark Mark | Favicon |
+| :---: | :---: | :---: |
+| ![Stupefy Logo Light](./logo-light.svg) | ![Stupefy Logo Dark](./logo-dark.svg) | ![Stupefy Favicon](./favicon.svg) |
+
+| Light Wordmark | Dark Wordmark |
+| :---: | :---: |
+| ![Stupefy Wordmark Light](./wordmark-light.svg) | ![Stupefy Wordmark Dark](./wordmark-dark.svg) |
+
+![Stupefy Social Preview](./social-preview.png)
+
 ---
 
 ## 2. Design Thought Process & Symbolism
