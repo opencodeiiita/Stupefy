@@ -4,9 +4,9 @@
   <!-- =================================================================== -->
   <!-- STUPEFY VISUAL IDENTITY — EDITABLE NATIVE VECTOR SOURCE             -->
   <!-- Concept: Luminous Arch, Split-Facet Ink Nib & 3 Shine Dashes       -->
-  <!-- Grid: 64x64 mark artboard | Arch center=(32,35), r_out=18.5, r_in=11-->
+  <!-- Typography: Rockwell Bold (Wordmark) | Georgia | Cascadia Code      -->
   <!-- Palette: White (#FFFFFF), Navy Blue (#0F294A), Cyan (#0891B2),      -->
-  <!--          Black (#09090B)                                            -->
+  <!--          Warm Amber (#D97706), Black (#09090B)                      -->
   <!-- =================================================================== -->
 
   <!-- LAYER 1: Artboard Backgrounds -->
@@ -30,9 +30,9 @@
   <g id="layer-marks" inkscape:groupmode="layer" inkscape:label="Logo Marks">
     <!-- Light-Mode Standalone Mark -->
     <g id="mark-light" transform="translate(64, 96) scale(2)">
-      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#0891B2" />
-      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#0891B2" />
-      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#0891B2" />
+      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#D97706" />
+      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#D97706" />
+      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#D97706" />
       <path id="arch-light" d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F294A" />
       <path id="nib-left-light" d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#0891B2" />
       <path id="nib-right-light" d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#0891B2" />
@@ -40,9 +40,9 @@
 
     <!-- Dark-Mode Standalone Mark -->
     <g id="mark-dark" transform="translate(64, 416) scale(2)">
-      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#22D3EE" />
-      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#22D3EE" />
-      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#22D3EE" />
+      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#FBBF24" />
+      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#FBBF24" />
+      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#FBBF24" />
       <path id="arch-dark" d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#FFFFFF" />
       <path id="nib-left-dark" d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#22D3EE" />
       <path id="nib-right-dark" d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#22D3EE" />
@@ -52,10 +52,10 @@
   <!-- LAYER 4: Wordmark Lockups (1.5x scale) -->
   <g id="layer-wordmarks" inkscape:groupmode="layer" inkscape:label="Wordmarks">
     <!-- Light-Mode Wordmark -->
-    <g id="wordmark-light" transform="translate(272, 112) scale(1.5)">
-      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#0891B2" />
-      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#0891B2" />
-      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#0891B2" />
+    <g id="wordmark-light" transform="translate(260, 112) scale(1.5)">
+      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#D97706" />
+      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#D97706" />
+      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#D97706" />
       <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F294A" />
       <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#0891B2" />
       <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#0891B2" />
@@ -63,19 +63,19 @@
         x="72"
         y="35"
         dominant-baseline="central"
-        fill="#09090B"
-        font-family="Inter, 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif"
+        fill="#0891B2"
+        font-family="'Rockwell', 'Rockwell Nova', 'Roboto Slab', Georgia, serif"
         font-size="38"
         font-weight="700"
-        letter-spacing="-0.025em"
+        letter-spacing="-0.02em"
       >Stupefy</text>
     </g>
 
     <!-- Dark-Mode Wordmark -->
-    <g id="wordmark-dark" transform="translate(272, 432) scale(1.5)">
-      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#22D3EE" />
-      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#22D3EE" />
-      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#22D3EE" />
+    <g id="wordmark-dark" transform="translate(260, 432) scale(1.5)">
+      <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#FBBF24" />
+      <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#FBBF24" />
+      <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#FBBF24" />
       <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#FFFFFF" />
       <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#22D3EE" />
       <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#22D3EE" />
@@ -83,11 +83,11 @@
         x="72"
         y="35"
         dominant-baseline="central"
-        fill="#FFFFFF"
-        font-family="Inter, 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif"
+        fill="#22D3EE"
+        font-family="'Rockwell', 'Rockwell Nova', 'Roboto Slab', Georgia, serif"
         font-size="38"
         font-weight="700"
-        letter-spacing="-0.025em"
+        letter-spacing="-0.02em"
       >Stupefy</text>
     </g>
   </g>
@@ -95,30 +95,32 @@
   <!-- LAYER 5: Favicon & Color Palette Swatches -->
   <g id="layer-specimens" inkscape:groupmode="layer" inkscape:label="Favicon &amp; Palette Swatches">
     <!-- Favicon 64x64 (White tile with Navy border) -->
-    <g id="specimen-favicon" transform="translate(740, 96)">
+    <g id="specimen-favicon" transform="translate(716, 96)">
       <rect x="2" y="2" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#0F294A" stroke-width="2" />
       <g transform="translate(8, 8) scale(0.75)">
-        <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#0891B2" />
-        <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#0891B2" />
-        <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#0891B2" />
+        <rect x="30" y="5" width="4" height="7.5" rx="2" fill="#D97706" />
+        <rect x="17.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(-32 19.5 11.55)" fill="#D97706" />
+        <rect x="42.5" y="7.8" width="4" height="7.5" rx="2" transform="rotate(32 44.5 11.55)" fill="#D97706" />
         <path d="M 18.5 46.9 A 18.5 18.5 0 1 1 45.5 46.9 L 40.0 41.7 A 11 11 0 1 0 24.0 41.7 Z" fill="#0F294A" />
         <path d="M 21.8 35.8 L 30.8 59 L 30.8 39.8 L 26.8 41.3 Z" fill="#0891B2" />
         <path d="M 42.2 35.8 L 33.2 59 L 33.2 39.8 L 37.2 41.3 Z" fill="#0891B2" />
       </g>
     </g>
 
-    <!-- Light Palette Swatches (Navy Blue, Cyan, Black) -->
-    <g id="palette-light" transform="translate(740, 192)">
+    <!-- Light Palette Swatches (Navy Blue, Cyan, Warm Amber, Black) -->
+    <g id="palette-light" transform="translate(716, 192)">
       <rect x="0" y="0" width="40" height="40" rx="6" fill="#0F294A" />
-      <rect x="52" y="0" width="40" height="40" rx="6" fill="#0891B2" />
-      <rect x="104" y="0" width="40" height="40" rx="6" fill="#09090B" />
+      <rect x="50" y="0" width="40" height="40" rx="6" fill="#0891B2" />
+      <rect x="100" y="0" width="40" height="40" rx="6" fill="#D97706" />
+      <rect x="150" y="0" width="40" height="40" rx="6" fill="#09090B" />
     </g>
 
-    <!-- Dark Palette Swatches (White, Bright Cyan, Navy-Slate) -->
-    <g id="palette-dark" transform="translate(740, 460)">
+    <!-- Dark Palette Swatches (White, Bright Cyan, Bright Amber, Navy) -->
+    <g id="palette-dark" transform="translate(716, 460)">
       <rect x="0" y="0" width="40" height="40" rx="6" fill="#FFFFFF" />
-      <rect x="52" y="0" width="40" height="40" rx="6" fill="#22D3EE" />
-      <rect x="104" y="0" width="40" height="40" rx="6" fill="#0F294A" />
+      <rect x="50" y="0" width="40" height="40" rx="6" fill="#22D3EE" />
+      <rect x="100" y="0" width="40" height="40" rx="6" fill="#FBBF24" />
+      <rect x="150" y="0" width="40" height="40" rx="6" fill="#0F294A" />
     </g>
   </g>
 </svg>

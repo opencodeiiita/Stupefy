@@ -31,7 +31,7 @@ Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S 
 
 1. **The Editorial Arch (`270°` open ring):** Frames the mark like an architectural dome or compiler lens, representing Stupefy's modular Markdown-first structure.
 2. **The Downward Split-Facet Ink Nib:** Two beveled indigo blades separated by a crisp central **ink slit** point straight down through the arch's opening—evoking both a classic **fountain pen nib** (*"Write in Markdown"*) and a **Markdown `↓` publish plummet** (*"Publish beautifully"*).
-3. **Three Radiating Shine Dashes:** Three symmetric slant dashes (`±32°`) in Cyan above the Navy Blue arch give the silhouette a subtle **lightbulb / spark-of-clarity** presence—capturing the essence of *"Stupefy"* (astonish with clarity) without resorting to cliché stars.
+3. **Three Radiating Shine Dashes:** Three symmetric slant dashes (`±32°`) in Warm Amber (`#D97706`) above the Navy Blue arch give the silhouette a subtle **lightbulb / spark-of-clarity** presence—capturing the essence of *"Stupefy"* (astonish with clarity) without resorting to cliché stars.
 
 ### Geometry & Proportions
 
@@ -45,15 +45,16 @@ Rather than relying on fantasy tropes (wands, lightning bolts, stars), folded-S 
 
 ## 3. Color Palette
 
-The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, and Black** palette—balancing editorial authority with modern developer clarity.
+The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, Warm Amber, and Black** palette—balancing editorial authority with modern developer clarity.
 
 ### Light Background Palette (Primary)
 
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
-| **Primary Ink (Text)** | Ink Black | `#09090B` | Wordmark `"Stupefy"`, primary headings, body text |
+| **Primary Ink (Writing)** | Ink Black | `#09090B` | Primary body copy, headings, tagline base |
 | **Structural Brand** | Deep Navy | `#0F294A` | Editorial arch, favicon border, card headers |
-| **Brand Accent** | Editorial Cyan | `#0891B2` | Split-facet ink nib, shine dashes, primary accents |
+| **Brand Accent (Wordmark & Nib)** | Editorial Cyan | `#0891B2` | `"Stupefy"` wordmark, split-facet ink nib, accents |
+| **Illumination Accent** | Warm Amber | `#D97706` | Three radiating shine dashes, highlight accents |
 | **Muted Text** | Slate 600 | `#475569` | Secondary captions and metadata |
 | **Surface** | Pure White | `#FFFFFF` | Primary light background, favicon tile, social preview |
 | **Subtle Surface** | Ice Tint | `#F8FAFC` | Cards and secondary light containers |
@@ -63,8 +64,9 @@ The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, and Black** p
 
 | Role | Name | HEX | Usage |
 | :--- | :--- | :--- | :--- |
-| **Primary Ink** | Pure White | `#FFFFFF` | Editorial arch and `"Stupefy"` wordmark on dark surfaces |
-| **Brand Accent** | Bright Cyan | `#22D3EE` | Split-facet ink nib, shine dashes, dark-mode accents |
+| **Primary Ink** | Pure White | `#FFFFFF` | Editorial arch and dark-mode headings |
+| **Brand Accent (Wordmark & Nib)** | Bright Cyan | `#22D3EE` | `"Stupefy"` wordmark, split-facet ink nib, accents |
+| **Illumination Accent** | Bright Amber | `#FBBF24` | Three radiating shine dashes on dark surfaces |
 | **Muted Text** | Slate 400 | `#94A3B8` | Secondary captions |
 | **Surface** | Midnight Navy | `#0A1628` | Primary dark background |
 | **Subtle Surface** | Deep Slate | `#0F294A` | Cards and dark containers |
@@ -74,8 +76,10 @@ The identity uses a crisp, high-contrast **White, Navy Blue, Cyan, and Black** p
 
 ## 4. Typography
 
-- **Primary Wordmark Typeface:** `Inter` (Bold `700`, tracking `-0.025em`)
-- **System Fallback Stack:** `'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif`
+- **Primary Wordmark Typeface:** `Rockwell` Bold (`700`, tracking `-0.02em`) — architectural slab-serif
+- **Wordmark Fallback Stack:** `'Rockwell Nova', 'Roboto Slab', Georgia, serif`
+- **Editorial Italic Accent:** `Georgia` Bold Italic (used for *"Publish beautifully."*)
+- **UI & Body Sans-Serif:** `'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif`
 - **Monospace (Code / CLI Examples):** `'Cascadia Code', 'Consolas', monospace`
 
 ---
@@ -118,8 +122,8 @@ Maintain a minimum clear space equal to **`0.5×` the width of the left spine** 
 | :--- | :--- | :--- |
 | `logo-light.svg` | Standalone mark for light backgrounds | `64 × 64` |
 | `logo-dark.svg` | Standalone mark for dark backgrounds | `64 × 64` |
-| `wordmark-light.svg` | Mark + `"Stupefy"` wordmark (light) | `228 × 64` |
-| `wordmark-dark.svg` | Mark + `"Stupefy"` wordmark (dark) | `228 × 64` |
+| `wordmark-light.svg` | Mark + `"Stupefy"` wordmark (light) | `248 × 64` |
+| `wordmark-dark.svg` | Mark + `"Stupefy"` wordmark (dark) | `248 × 64` |
 | `favicon.svg` | Adaptive vector browser tab icon | `64 × 64` |
 | `favicon-32x32.png` | Standard PNG favicon | `32 × 32 px` |
 | `favicon-180x180.png` | Apple Touch / high-DPI PNG icon | `180 × 180 px` |
