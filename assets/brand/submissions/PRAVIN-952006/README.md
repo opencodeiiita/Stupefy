@@ -1,69 +1,57 @@
-# Stupefy Brand Identity — `@PRAVIN-952006`
+# Stupefy Brand Identity — PRAVIN-952006
 
-Handmade brand assets for **Stupefy** designed in Figma.
-
-## Editable Source
-
-- **Public Figma file:** https://www.figma.com/design/AU58J4g4E8kTQ5v5LSD35S/stupefy?node-id=0-1
+- **Public Editable Figma Project:** https://www.figma.com/design/AU58J4g4E8kTQ5v5LSD35S/stupefy?node-id=66-2&t=yWLKHShrqFPznGQ0-1
+- **License:** MIT (100% original geometric vector artwork; no copyrighted third-party franchise imagery or assets)
 
 ## Thought Process
 
-- **Color theme:** I chose this deep purple, lavender, and gold palette based on the color theme you mentioned liking previously, and adapted it into matching light and dark variants so both keep clean contrast.
-- **Logo mark (`S` + star):** The `S` mark came out of a random idea of building the letter from 5 tilted rounded segments and giving each rectangle an incrementally darker shade of purple from top to bottom. That stepped progression gives the mark a subtle sense of depth and motion without needing heavy gradients or clutter.
-- **Spark star:** I paired the `S` with a simple 5-point gold star in the top-right corner (`44×44` on the artboard) to add a quick visual accent that still stays readable when scaled down to `16px`.
-- **Light & dark contrast:** On dark backgrounds (`#2D0059`), the `S` uses lighter lavender steps (`#D9B2FF` down to `#B871FF`) with a bright gold star (`#FFDD00`). On light backgrounds, the 5 segments step from `#B47CFF` down to `#6015BD` with a deeper amber star (`#D97706`) so it stays crisp on white.
+So u have said not to concentrate not on s and also u said Harry Potter inspired so I thought what actually is stupefy doing so turning markdowns into beautiful sites so how it becomes magically beautiful is the part we are doing here so I thought of having magical wand first everything looked very flat even I didn’t like my own work so I asked ai what to do to give a lively look it gave couple of ideas like gradient shadow fill and exact hex codes to maintain a beautiful theme with that said I have designed my level best logo for stupefy…
+
+## Included Assets
+
+| File | Purpose | Dimensions / Format |
+| :--- | :--- | :--- |
+| `logo-light.svg` | Icon mark for light backgrounds (deep violet wand badge) | `256x256` vector SVG |
+| `logo-dark.svg` | Icon mark for dark backgrounds (soft lavender wand badge) | `256x256` vector SVG |
+| `wordmark-light.svg` | Logo + "Stupefy" wordmark for light backgrounds | `939x525` outlined vector SVG |
+| `wordmark-dark.svg` | Logo + "Stupefy" wordmark for dark backgrounds | `939x525` outlined vector SVG |
+| `favicon.svg` | Scalable browser tab icon | `256x256` vector SVG |
+| `favicon-32x32.png` | Standard browser favicon | `32x32` PNG |
+| `favicon-180x180.png` | High-DPI / Apple Touch icon | `180x180` PNG |
+| `social-preview.png` | GitHub repository OpenGraph preview banner | `1280x640` PNG |
 
 ## Color Palette
 
-### Light Theme (`logo-light.svg` / `wordmark-light.svg`)
+### Dark Icon & Dark Banner (`logo-light.svg`, `wordmark-dark.svg`, `social-preview.png`)
 
-| Element | Hex |
-| --- | --- |
-| `S` Segment 1 (Top) | `#B47CFF` |
-| `S` Segment 2 | `#9F5CF7` |
-| `S` Segment 3 (Middle) | `#8B3EEF` |
-| `S` Segment 4 | `#7626D9` |
-| `S` Segment 5 (Bottom) | `#6015BD` |
-| Star Accent (on light) | `#D97706` |
-| Wordmark Text | `#111827` |
-| Light Surface | `#FFFDFD` |
+- **Royal Violet Highlight:** `#4C1D95`
+- **Deep Midnight Purple:** `#2E1065`
+- **Wordmark Text (Dark):** `#FFFFFF`
 
-### Dark Theme (`logo-dark.svg` / `wordmark-dark.svg` / `favicon.svg`)
+### Light Icon & Light Banner (`logo-dark.svg`, `wordmark-light.svg`)
 
-| Element | Hex |
-| --- | --- |
-| Deep Purple Background | `#2D0059` |
-| `S` Segment 1 (Top) | `#D9B2FF` |
-| `S` Segment 2 | `#D0A1FF` |
-| `S` Segment 3 (Middle) | `#C993FF` |
-| `S` Segment 4 | `#BF7FFF` |
-| `S` Segment 5 (Bottom) | `#B871FF` |
-| Star Accent (on dark) | `#FFDD00` |
-| Light Badge Surface (on dark) | `#EDEDED` |
+- **Soft Lavender Highlight:** `#EFE5FF`
+- **True Lavender Midtone:** `#D8C2FF`
+- **Pastel Violet Anchor:** `#B994FF`
+- **Light Banner Gradient:** `#FAF7FF` → `#EFE7FF` → `#DEC9FF`
+- **Wordmark Text (Light):** `#111827`
+
+### Wand & Spell Accents (Shared)
+
+- **Wand Wood Highlight:** `#9A5533`
+- **Wand Wood Shadow:** `#3B1A0E`
+- **Wand Band Amber:** `#B45309`
+- **Sparkle Gold:** `#FDE047` → `#F59E0B`
+- **Sparkle Crimson Core:** `#E11D48`
 
 ## Typography
 
-- **Wordmark (`Stupefy`):** Geometric Sans-Serif (ExtraBold — Plus Jakarta Sans / Inter style, outlined in SVG for consistent rendering everywhere)
-- **Social Preview Tagline:** Decorative Script (`Write in Markdown. Publish Beautifully.`)
-- **Social Preview Description:** Monospace (`JetBrains Mono` / monospace)
+- **Wordmark (`Stupefy`):** Geometric bold sans-serif (converted to clean vector outlines in SVG exports for consistent rendering without missing fonts)
+- **Social Preview Tagline:** Italic serif (`Write in Markdown. Publish Beautifully.`)
+- **Social Preview Subcopy:** Clean sans-serif / monospace body text
 
 ## Minimum Size & Clear Space
 
-- **Icon / Favicon minimum size:** `16 × 16 px` (digital)
-- **Wordmark minimum height:** `24 px`
-- **Clear space:** Maintain padding of at least `25%` of the icon height (roughly the width of the star accent) on all four sides of the logo and wordmark.
-
-## Files Included
-
-- `logo-light.svg` — Logo icon for light backgrounds
-- `logo-dark.svg` — Logo icon for dark backgrounds
-- `wordmark-light.svg` — Icon + `Stupefy` wordmark for light backgrounds
-- `wordmark-dark.svg` — Icon + `Stupefy` wordmark for dark backgrounds
-- `favicon.svg` — Scalable vector favicon
-- `favicon-32x32.png` — `32×32` px PNG favicon
-- `favicon-180x180.png` — `180×180` px PNG touch icon
-- `social-preview.png` — `1280×640` px GitHub social preview banner
-
-## License
-
-All assets in this folder are original handmade vector artwork created in Figma and licensed under the **MIT License** (same as Stupefy).
+- **Minimum Icon Size:** `16x16px` (bold diagonal wand and 4-point sparkles stay crisp and recognizable at `16px`)
+- **Minimum Wordmark Width:** `120px`
+- **Clear Space:** Keep at least `0.25x` of the icon's width as clear padding on all four sides of the logo and wordmark.
