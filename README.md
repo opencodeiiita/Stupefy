@@ -102,7 +102,7 @@ Everything is neatly split into focused workspace packages: (๑•̀ㅂ•́)و
 
 ### Docs φ(゜▽゜\*)♪
 
-- [Architecture Overview](docs/architecture.md) _(package boundaries + 5 pipeline diagrams)_
+- [Architecture Overview](docs/architecture.md)
 - [Getting Started](docs/getting-started.md)
 - [Configuration Reference](docs/configuration.md)
 

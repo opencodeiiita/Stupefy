@@ -7,6 +7,7 @@ export * from "./content/metadata.js";
 export * from "./build/orchestrator.js";
 export * from "./build/context.js";
 export * from "./build/output.js";
+export * from "./build/reporting.js";
 export * from "./urls/index.js";
 export * from "./assets/index.js";
 export * from "./errors/index.js";

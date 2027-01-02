@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { confirm } from "@inquirer/prompts";
 import type { Command } from "commander";
+import { resolveGlobalOptions } from "../utils/index.js";
 
 /**
  * Options accepted by {@link initProject}.
@@ -229,11 +230,22 @@ export function registerInitCommand(program: Command): void {
     .description("Initialize a new Stupefy project from the starter template")
     .argument("[project-name]", "Directory for the new project (defaults to current directory)")
     .option("-f, --force", "Overwrite existing files without asking for confirmation")
-    .action(async (projectName?: string, commandOptions?: { force?: boolean }) => {
-      try {
-        await initProject(projectName, { force: Boolean(commandOptions?.force) });
-      } catch (error: unknown) {
-        program.error(`error: ${formatErrorMessage(error)}`, { exitCode: 1 });
-      }
-    });
+    .action(
+      async (
+        projectName: string | undefined,
+        commandOptions: { force?: boolean },
+        command: Command,
+      ) => {
+        try {
+          const globalOptions = resolveGlobalOptions(command);
+          await initProject(projectName, {
+            force: Boolean(commandOptions.force),
+            cwd: globalOptions.cwd,
+            ...(globalOptions.quiet ? { log: () => {} } : {}),
+          });
+        } catch (error: unknown) {
+          program.error(`error: ${formatErrorMessage(error)}`, { exitCode: 1 });
+        }
+      },
+    );
 }
