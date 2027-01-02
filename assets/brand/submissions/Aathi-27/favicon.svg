@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Stupefy">
+  <rect x="0" y="0" width="512" height="512" rx="128" fill="#6C4CFF"/>
+  <path d="M 330 190 C 330 152 292 134 258 134 C 214 134 186 160 186 198 C 186 234 214 252 256 260 C 298 268 326 286 326 322 C 326 360 294 386 252 386 C 212 386 178 366 178 330" fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
