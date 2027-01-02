@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Stupefy logo">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#4B2BD6"/></linearGradient></defs>
+  <rect x="56" y="56" width="400" height="400" rx="104" fill="url(#g)"/>
+  <path d="M 330 190 C 330 152 292 134 258 134 C 214 134 186 160 186 198 C 186 234 214 252 256 260 C 298 268 326 286 326 322 C 326 360 294 386 252 386 C 212 386 178 366 178 330" fill="none" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M392 92 L404 124 L436 136 L404 148 L392 180 L380 148 L348 136 L380 124 Z" fill="(61, 220, 151)" opacity="0.95"/>
+</svg>
